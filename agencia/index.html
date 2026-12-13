@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Piensa y Hazte Rápido · Sala de estrategia</title>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Piensa y Hazte Rápido · Sala de estrategia">
+<meta property="og:description" content="Ofertas, funnels, anuncios y calendario de la marca.">
+<script src="https://unpkg.com/lucide@1.89.0/dist/umd/lucide.min.js"></script>
+<style>
+:root{--ink:#1d1d1f;--mute:#6e6e73;--soft:#86868b;--bg:#f5f5f7;--card:#fff;--line:rgba(0,0,0,.08);--pj:#FF5A3C;--r:22px;--sh:0 1px 2px rgba(0,0,0,.04),0 12px 32px -18px rgba(0,0,0,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.45;letter-spacing:-.011em;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+img{display:block;max-width:100%}svg.lucide{width:1em;height:1em;stroke-width:2}
+.shell{display:flex;min-height:100vh}
+aside{width:248px;flex:none;background:rgba(255,255,255,.72);backdrop-filter:saturate(180%) blur(24px);-webkit-backdrop-filter:saturate(180%) blur(24px);border-right:1px solid var(--line);padding:20px 12px;position:sticky;top:0;height:100vh;overflow:auto;z-index:5}
+.marca{display:flex;gap:11px;align-items:center;padding:2px 8px 20px}
+.av{width:38px;height:38px;border-radius:50%;object-fit:cover;object-position:50% 16%;flex:none}
+.marca b{display:block;font-size:14px;font-weight:600}.marca small{color:var(--soft);font-size:12px}
+.nl{display:flex;align-items:center;gap:11px;padding:7px 9px;border-radius:10px;font-size:14px;font-weight:500;margin-bottom:1px;transition:background .15s}
+.nl:hover{background:rgba(0,0,0,.045)}.nl.on{background:rgba(0,0,0,.08)}
+.tile{width:28px;height:28px;border-radius:7.5px;display:grid;place-items:center;color:#fff;font-size:15px;flex:none;background:var(--ink)}
+.nl.on .tile{background:var(--pj)}
+.sep{font-size:11px;color:var(--soft);padding:18px 10px 6px;font-weight:600}
+main{flex:1;min-width:0;padding:44px clamp(18px,4vw,56px) 96px}
+.in{max-width:1180px;margin:0 auto}
+h1{font-size:clamp(34px,4.6vw,56px);line-height:1.05;font-weight:700;letter-spacing:-.035em}
+h2{font-size:clamp(24px,2.6vw,32px);line-height:1.1;font-weight:700;letter-spacing:-.028em}
+h3{font-size:17px;font-weight:600;letter-spacing:-.02em}
+h1 i,h2 i,h3 i{font-style:normal;color:var(--soft)}
+.sub{color:var(--mute);max-width:640px;margin:12px 0 34px;font-size:19px;line-height:1.38;letter-spacing:-.015em}
+.card{background:var(--card);border-radius:var(--r);padding:26px;box-shadow:var(--sh)}
+.grid{display:grid;gap:16px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.mut{color:var(--mute)}.soft{color:var(--soft)}.sm{font-size:13.5px}.xs{font-size:12px}
+.cap{font-size:12px;font-weight:600;color:var(--soft);letter-spacing:.02em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:10px 18px;border-radius:980px;background:var(--pj);color:#fff;font-weight:500;font-size:14px;transition:transform .2s,filter .2s}
+.btn:hover{transform:scale(1.03);filter:brightness(1.07)}.btn.k{background:var(--ink)}.btn.g{background:rgba(0,0,0,.06);color:var(--ink)}
+.lk{color:var(--pj);font-weight:500;display:inline-flex;align-items:center;gap:4px}.lk:hover{text-decoration:underline}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:980px;font-size:12px;font-weight:600;background:rgba(0,0,0,.06)}
+.chip.p{background:var(--pj);color:#fff}.chip.k{background:var(--ink);color:#fff}
+.up{animation:up .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hov{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}.hov:hover{transform:scale(1.015);box-shadow:0 2px 4px rgba(0,0,0,.05),0 30px 60px -30px rgba(0,0,0,.3)}
+ul.ok{list-style:none;display:grid;gap:10px}ul.ok li{display:flex;gap:10px;align-items:flex-start}ul.ok i{margin-top:3px;flex:none}
+.row{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:13px 0;border-top:1px solid var(--line)}.row:first-child{border-top:0}
+.seg{display:inline-flex;background:rgba(0,0,0,.06);border-radius:10px;padding:2px;gap:2px}
+.seg button{padding:6px 14px;border-radius:8px;font-size:13px;font-weight:500;transition:background .2s,box-shadow .2s}.seg button.on{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+@media(max-width:1000px){.g3{grid-template-columns:1fr 1fr}}
+.hb{display:none}
+
+
+/* SOCIA por dentro: agentes */
+.agc{--pl:#F0966B;position:relative;background:#000;color:#f5f5f7;border-radius:30px;padding:36px 36px 26px;margin:0 0 44px;overflow:hidden}
+.agc:before{content:"";position:absolute;inset:0;background:radial-gradient(55% 65% at 38% 64%,rgba(180,85,45,.36),transparent 70%),radial-gradient(rgba(255,255,255,.1) 1px,transparent 1.5px) 0 0/24px 24px;-webkit-mask-image:radial-gradient(95% 95% at 50% 58%,#000 25%,transparent 100%);mask-image:radial-gradient(95% 95% at 50% 58%,#000 25%,transparent 100%);pointer-events:none}
+.agc>*{position:relative}
+.agh{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.agh p{color:#a1a1a6;font-size:17px;max-width:560px;margin-top:10px;line-height:1.4}
+.agseg{background:rgba(255,255,255,.12)}.agseg button{color:#f5f5f7}.agseg button.on{background:#f5f5f7;color:#1d1d1f}
+.agw{position:relative;width:100%}
+.agst{position:absolute;left:0;top:0;transform-origin:0 0}
+#agsvg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.agp{fill:none;stroke:rgba(255,255,255,.14);stroke-width:1.5}
+.ags{fill:none;stroke:var(--pl);stroke-width:3;stroke-linecap:round;stroke-dasharray:70 4000;stroke-dashoffset:70;filter:drop-shadow(0 0 6px var(--pl))}
+.agp.h{stroke-dasharray:2 7;stroke:rgba(255,255,255,.12)}.ags.h{stroke:#fff;stroke-width:2.5;filter:drop-shadow(0 0 6px #fff)}
+.ag{position:absolute;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:20px;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transition:border-color .45s,box-shadow .45s,opacity .45s,background .6s,color .6s}
+.agq{padding:18px 20px;display:flex;flex-direction:column;justify-content:space-between}
+.agq.on{border-color:rgba(255,255,255,.24)}
+.agq .who{display:flex;align-items:center;gap:10px}.agq img{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:50% 16%}
+.agq .who b{display:block;font-size:14px;font-weight:600}.agq .who small{font-size:12px;color:#86868b}
+.agq .mic{margin-left:auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;font-size:15px;transition:background .3s}
+.agq.on .mic{background:var(--pj);animation:late 1.3s ease-in-out infinite}
+.agq p{font-size:22px;font-weight:600;letter-spacing:-.022em;line-height:1.15;min-height:27px}
+.car{display:inline-block;width:2px;height:22px;background:var(--pl);margin-left:3px;vertical-align:-3px;animation:parp 1s steps(1) infinite}
+.agk{position:absolute;border-radius:50%}
+.agk:before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 50%,var(--pj) 78%,#fff 100%);animation:gira 4s linear infinite;-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px));mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px))}
+.agk.go:before{animation-duration:1.1s}
+.agk .halo{position:absolute;inset:0;border-radius:50%;border:1.5px solid var(--pl);opacity:0}
+.agk.go .halo{animation:halo 2.2s ease-out infinite}.agk.go .halo.h2{animation-delay:1.1s}
+.agk .orb{position:absolute;inset:-14%;border-radius:50%;border:1px solid rgba(255,255,255,.09);animation:gira 11s linear infinite}
+.agk .orb b{position:absolute;top:-4px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--pl);box-shadow:0 0 12px var(--pl)}
+.agk .orb.o2{inset:-28%;animation-duration:17s;animation-direction:reverse}.agk .orb.o2 b{width:5px;height:5px;top:-3px;margin-left:-2.5px;background:#fff;box-shadow:0 0 10px #fff}
+.agk .kin{position:absolute;inset:9%;border-radius:50%;background:radial-gradient(circle at 35% 28%,#4a2616,#0b0b0c 72%);box-shadow:inset 0 0 34px rgba(180,85,45,.5),0 0 70px rgba(180,85,45,.4);display:grid;place-content:center;text-align:center;transition:box-shadow .5s}
+.agk.go .kin{box-shadow:inset 0 0 44px rgba(240,150,107,.6),0 0 110px rgba(180,85,45,.75)}
+.agk .kin b{font-size:25px;font-weight:700;letter-spacing:.05em;line-height:1}.agk .kin small{font-size:11.5px;color:#a1a1a6;margin-top:5px;display:block}
+.agks{position:absolute;text-align:center;font-size:14px;color:#a1a1a6;font-weight:500;white-space:nowrap}
+.agn{display:flex;align-items:center;gap:13px;padding:0 16px;opacity:.45;overflow:hidden}
+.agn .tile{width:40px;height:40px;border-radius:11px;font-size:20px;background:rgba(255,255,255,.12);transition:background .4s}
+.agn .tx{flex:1;min-width:0}.agn .tx b{display:block;font-size:15px;font-weight:600}
+.agn .s{display:block;font-size:12.5px;color:#a1a1a6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:18px}
+.agn.on,.agn.ok,.agn.esp{opacity:1}
+.agn.on{border-color:var(--pl);background:rgba(255,255,255,.09);box-shadow:0 0 0 4px rgba(240,150,107,.12),0 0 44px -8px rgba(180,85,45,.85)}
+.agn.on .tile,.agn.ok .tile{background:var(--pj)}
+.agn.esp .s{animation:resp 1.4s ease-in-out infinite}.agn.rec .s{color:var(--pl)}
+.agn.ok .s{color:#f5f5f7;font-weight:600;font-size:13.5px}
+.agn .okk{position:absolute;right:12px;top:12px;width:20px;height:20px;border-radius:50%;background:#f5f5f7;color:#000;display:grid;place-items:center;font-size:13px;transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1)}.agn .okk svg{stroke-width:3}
+.agn.ok .okk{transform:scale(1)}
+.agn .bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.07);transition:opacity .4s}.agn .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pj),var(--pl))}
+.agn.ok .bar{opacity:0}
+.ago{display:flex;flex-direction:column;overflow:hidden}
+.ago .oh{height:72px;flex:none;padding:0 18px;display:flex;align-items:center}
+.ago .oh b{display:block;font-size:16px;font-weight:700;letter-spacing:-.02em}.ago .oh small{font-size:12px;color:#86868b}
+.agr{flex:1;padding:0 18px;display:flex;flex-direction:column;justify-content:center;border-top:1px solid rgba(255,255,255,.09);opacity:0;transform:translateX(-12px);transition:opacity .5s,transform .5s cubic-bezier(.2,.7,.2,1)}
+.agr span{font-size:11.5px;color:#86868b}.agr b{font-size:14.5px;font-weight:600;letter-spacing:-.015em}
+.agr.on{opacity:1;transform:none}
+.ago.on{border-color:rgba(255,255,255,.22)}
+.ago.fin{background:#f5f5f7;color:#1d1d1f;border-color:#fff;box-shadow:0 0 90px -12px rgba(240,150,107,.9)}
+.ago.fin .agr{border-top-color:rgba(0,0,0,.08)}.ago.fin .agr span,.ago.fin .oh small{color:#6e6e73}
+.agst.m .agq p{font-size:20px}.agst.m .agn{padding:0 14px;gap:11px;border-radius:16px}.agst.m .agn .tile{width:36px;height:36px;font-size:18px}
+.agst.m .agk .kin b{font-size:17px}.agst.m .agk .kin small{font-size:10px;margin-top:3px}.agst.m .agk .orb.o2{inset:-20%}
+.agst.m .ago .oh{height:46px}.agst.m .agr{flex-direction:row;justify-content:space-between;align-items:center}.agst.m .agr b{font-size:13px}
+.agf{display:flex;gap:14px 34px;align-items:baseline;flex-wrap:wrap;margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1)}
+.agf div{display:flex;align-items:baseline;gap:8px}.agf b{font-size:28px;font-weight:700;letter-spacing:-.03em}.agf span{color:#a1a1a6;font-size:14px}.agf small{margin-left:auto;color:#86868b;font-size:12px}
+@keyframes gira{to{transform:rotate(360deg)}}@keyframes halo{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.8);opacity:0}}
+@keyframes parp{50%{opacity:0}}@keyframes resp{50%{opacity:.35}}@keyframes late{50%{box-shadow:0 0 0 7px rgba(180,85,45,.25)}}
+@media(max-width:640px){.agc{padding:26px 16px 20px;border-radius:24px}.agf small{margin-left:0;width:100%}}
+@media(prefers-reduced-motion:reduce){.agk:before,.agk .orb,.agk .halo{animation:none!important}}
+
+/* portada */
+.hero{position:relative;border-radius:30px;overflow:hidden;background:#000;color:#f5f5f7;min-height:430px;display:flex;align-items:flex-end;margin-bottom:44px}
+.hero img{position:absolute;right:0;top:0;height:100%;width:58%;object-fit:cover;object-position:50% 18%;-webkit-mask-image:linear-gradient(to right,transparent,#000 45%);mask-image:linear-gradient(to right,transparent,#000 45%)}
+.hero>div{position:relative;padding:44px;max-width:620px}.hero i{color:#86868b}.hero p{color:#a1a1a6;font-size:19px;margin:14px 0 24px;line-height:1.38}
+@media(max-width:780px){.hero img{width:100%;opacity:.45;-webkit-mask-image:none;mask-image:none}.hero>div{padding:28px}}
+.area{display:flex;flex-direction:column;gap:22px;min-height:190px;justify-content:space-between}
+.area .tile{width:44px;height:44px;border-radius:12px;font-size:22px}
+.area b{font-size:22px;font-weight:700;letter-spacing:-.025em;display:block}
+
+/* flujo animado */
+.flujo{position:relative;display:flex;align-items:stretch;gap:0;overflow-x:auto;padding:6px 2px 10px}
+.paso{flex:1;min-width:104px;position:relative;padding:0 8px;text-align:center}
+.paso .pt{width:34px;height:34px;border-radius:50%;background:#fff;box-shadow:var(--sh);display:grid;place-items:center;margin:0 auto 10px;font-size:13px;font-weight:700;position:relative;z-index:2;animation:enc 6s infinite;animation-delay:calc(var(--i)*.75s)}
+.paso:before{content:"";position:absolute;top:17px;left:-50%;width:100%;height:2px;background:rgba(0,0,0,.1)}.paso:first-child:before{display:none}
+.paso b{font-size:13px;font-weight:600;display:block;line-height:1.25}.paso small{color:var(--soft);font-size:12px}
+.pq{position:absolute;top:12px;left:0;width:12px;height:12px;border-radius:50%;background:var(--pj);z-index:3;box-shadow:0 0 0 5px color-mix(in srgb,var(--pj) 18%,transparent);offset-path:none;animation:viaja 6s linear infinite}
+@keyframes viaja{0%{left:calc(50%/var(--n));opacity:0}5%{opacity:1}95%{opacity:1}100%{left:calc(100% - 50%/var(--n) - 12px);opacity:0}}
+@keyframes enc{0%,8%{background:var(--ink);color:#fff;transform:scale(1.12)}16%,100%{background:#fff;color:var(--ink);transform:none}}
+
+/* ofertas */
+.of{padding:0;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.of .ft{aspect-ratio:16/9;overflow:hidden;background:#e8e8ed}.of .ft img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.of:hover .ft img{transform:scale(1.05)}
+.of .bd{padding:24px 26px 26px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pr{font-size:44px;font-weight:700;letter-spacing:-.04em;line-height:1}
+.of .st{position:absolute;top:16px;left:16px}
+.dk{background:#1d1d1f;color:#f5f5f7}.dk .mut,.dk .cap{color:#a1a1a6}.dk .row{border-color:rgba(255,255,255,.12)}
+/* ventana mac + demo */
+.mac{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 0 0 1px rgba(0,0,0,.08),0 40px 80px -40px rgba(0,0,0,.45)}
+.mac .bar{display:flex;gap:7px;align-items:center;padding:11px 14px;background:#ececee;border-bottom:1px solid rgba(0,0,0,.08)}
+.mac .bar b{width:11px;height:11px;border-radius:50%;display:block;background:#ff5f57}.mac .bar b:nth-child(2){background:#febc2e}.mac .bar b:nth-child(3){background:#28c840}
+.mac .bar span{flex:1;text-align:center;font-size:12px;color:var(--mute);font-weight:500;margin-right:48px}
+.url{flex:1;margin:0 40px 0 12px;background:#fff;border-radius:7px;font-size:12px;color:var(--mute);padding:4px 12px;text-align:center;display:block}
+.demo{display:grid;grid-template-columns:230px 1fr;min-height:380px}
+.demo .ls{background:#f5f5f7;padding:14px;display:grid;gap:6px;align-content:start;border-right:1px solid var(--line)}
+.demo .ls button{text-align:left;padding:10px 12px;border-radius:10px;font-size:13.5px;font-weight:500;transition:background .2s}.demo .ls button:hover{background:rgba(0,0,0,.05)}.demo .ls button.on{background:var(--ink);color:#fff}
+.demo .ch{padding:22px;display:flex;flex-direction:column;gap:12px}
+.msg{max-width:84%;padding:11px 15px;border-radius:18px;font-size:14.5px;line-height:1.35}.msg.yo{align-self:flex-end;background:var(--pj);color:#fff;border-bottom-right-radius:5px}.msg.so{background:#f0f0f2;border-bottom-left-radius:5px}
+.dots{display:inline-flex;gap:4px;padding:4px 2px}.dots i{width:7px;height:7px;border-radius:50%;background:#a1a1a6;animation:dt 1s infinite}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes dt{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+.rep{border:1px solid var(--line);border-radius:16px;overflow:hidden;max-width:84%}.rep div{display:flex;justify-content:space-between;gap:16px;padding:11px 15px;border-top:1px solid var(--line);font-size:14px}.rep div:first-child{border:0}
+@media(max-width:700px){.demo{grid-template-columns:1fr}.demo .ls{border-right:0;border-bottom:1px solid var(--line)}}
+
+/* funnel */
+.blk{margin-top:56px}.blk>header{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.kn{font-size:13px;font-weight:600;color:var(--pj)}
+.pv{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.ans{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 28px}@media(max-width:1000px){.ans{grid-template-columns:1fr}}
+.vista{background:#e8e8ed;border-radius:var(--r);padding:clamp(16px,3vw,40px);display:grid;place-items:center;overflow:hidden}
+.esc-d{width:100%;min-width:0}.esc-d .mac{width:100%}.vista>*{min-width:0}
+.fr{width:1200px;height:760px;border:0;display:block;transform-origin:0 0;background:#fff;position:absolute;left:0;top:0}
+.frw{position:relative;overflow:hidden;width:100%}
+.iph{width:300px;border-radius:46px;background:#1d1d1f;padding:11px;box-shadow:0 0 0 1.5px #3a3a3c,0 40px 70px -34px rgba(0,0,0,.6);position:relative}
+.iph:before{content:"";position:absolute;top:20px;left:50%;transform:translateX(-50%);width:84px;height:24px;border-radius:14px;background:#000;z-index:3}
+.iph .sc{border-radius:36px;overflow:hidden;background:#fff;height:600px;position:relative}
+.iph iframe{width:390px;height:780px;border:0;transform:scale(.7128);transform-origin:0 0;display:block}
+.an{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-top:1px solid var(--line)}
+.an .tile{width:30px;height:30px;font-size:15px}
+.reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:16px}
+.reel{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column}
+.reel .th{aspect-ratio:9/13;position:relative;background:#000;overflow:hidden}
+.reel .th img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}.reel:hover .th img{transform:scale(1.06)}
+.reel .th:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.78),transparent 52%)}
+.reel .tp{position:absolute;top:12px;left:12px;z-index:2;background:rgba(255,255,255,.22);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff}
+.reel .pl{position:absolute;top:12px;right:12px;z-index:2;color:#fff;font-size:18px}
+.reel .gh{position:absolute;left:14px;right:14px;bottom:14px;color:#fff;font-weight:700;font-size:16px;line-height:1.18;letter-spacing:-.02em;z-index:2}
+.reel .inf{padding:16px;display:grid;gap:10px;font-size:13.5px}
+.ln{display:grid;grid-template-columns:8px 1fr;gap:10px;align-items:start}.ln:before{content:"";width:8px;height:8px;border-radius:50%;margin-top:5px;background:var(--c)}
+.ln b{display:block;font-size:11px;color:var(--soft);font-weight:600;text-transform:uppercase;letter-spacing:.03em}
+.lm{display:flex;gap:16px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}.lm:first-of-type{border-top:0}
+.doc{width:52px;height:68px;border-radius:7px;overflow:hidden;flex:none;box-shadow:0 10px 20px -10px rgba(0,0,0,.45);position:relative;background:var(--ink)}
+.doc img{width:100%;height:60%;object-fit:cover}.doc span{position:absolute;bottom:6px;left:0;right:0;text-align:center;color:#fff;font-size:10px;font-weight:700}
+.kw{font-family:ui-monospace,"SF Mono",Menlo,monospace;background:var(--ink);color:#fff;border-radius:6px;padding:2px 8px;font-size:12px}
+.tel{width:290px;margin:0 auto;border-radius:46px;background:#1d1d1f;padding:11px;box-shadow:0 0 0 1.5px #3a3a3c,0 40px 70px -34px rgba(0,0,0,.6);position:relative}
+.tel:before{content:"";position:absolute;top:20px;left:50%;transform:translateX(-50%);width:84px;height:24px;border-radius:14px;background:#000;z-index:3}
+.tel .sc{border-radius:36px;background:#fff;height:540px;display:flex;flex-direction:column;overflow:hidden}
+.tel .hd{padding:48px 14px 10px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:9px;font-weight:600;font-size:13.5px;background:rgba(245,245,247,.9)}
+.tel .bd{padding:14px 12px;display:flex;flex-direction:column;gap:8px;flex:1}
+.bu{max-width:82%;padding:9px 13px;border-radius:18px;font-size:13px;line-height:1.33;opacity:0;animation:up .5s forwards}
+.bu.ella{align-self:flex-end;background:var(--pj);color:#fff;border-bottom-right-radius:5px}.bu.bot{background:#e9e9eb;border-bottom-left-radius:5px}
+
+/* administrador de anuncios */
+.adm{background:#fff;border-radius:16px;overflow:hidden;font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:13px;color:#1c2b33;box-shadow:0 0 0 1px rgba(0,0,0,.08),0 40px 80px -44px rgba(0,0,0,.4);letter-spacing:0}
+.adm .top{display:flex;align-items:center;gap:12px;padding:11px 16px;border-bottom:1px solid #dee1e4;flex-wrap:wrap}
+.adm .lg{width:28px;height:28px;border-radius:8px;background:#0a66ff;color:#fff;display:grid;place-items:center;font-size:16px}
+.adm .acc{border:1px solid #cbd2d9;border-radius:6px;padding:6px 12px;font-weight:600;display:flex;gap:8px;align-items:center}
+.adm .nota{margin-left:auto;background:#fff4ce;color:#6b5200;border-radius:6px;padding:5px 10px;font-weight:600;font-size:12px}
+.adm .tabs{display:flex;gap:4px;padding:10px 12px 0;background:#f1f4f7}
+.adm .tabs button{padding:11px 18px;border-radius:8px 8px 0 0;font-weight:600;color:#465a69;display:flex;gap:8px;align-items:center;font-size:13.5px}
+.adm .tabs button.on{background:#fff;color:#0a66ff;box-shadow:0 -1px 0 #dee1e4,1px 0 0 #dee1e4,-1px 0 0 #dee1e4}
+.adm .tabs em{font-style:normal;background:#0a66ff;color:#fff;border-radius:4px;padding:1px 7px;font-size:11.5px}
+.adm .acts{display:flex;gap:8px;padding:10px 14px;border-bottom:1px solid #dee1e4;flex-wrap:wrap;align-items:center}
+.adm .cr{background:#0d8a3e;color:#fff;border-radius:6px;padding:7px 13px;font-weight:700}.adm .bt{background:#e4e8ec;border-radius:6px;padding:7px 12px;font-weight:600}
+.adm .sc{overflow-x:auto}.adm table{width:100%;border-collapse:collapse;min-width:1020px}
+.adm th{text-align:left;font-weight:600;color:#465a69;padding:10px 12px;border-bottom:1px solid #dee1e4;border-right:1px solid #eef1f3;background:#f8fafb;white-space:nowrap;font-size:12.5px}
+.adm td{padding:11px 12px;border-bottom:1px solid #eef1f3;vertical-align:middle;border-right:1px solid #f4f6f8}
+.adm tr.f{cursor:pointer;transition:background .15s}.adm tr.f:hover{background:#f1f6ff}.adm tr.f.on{background:#e3eeff}
+.adm .cb{width:15px;height:15px;border:1.5px solid #8d99a4;border-radius:3px;display:block}.adm tr.on .cb{background:#0a66ff;border-color:#0a66ff}
+.adm .tg{width:30px;height:17px;border-radius:17px;background:#0a66ff;position:relative;display:inline-block}.adm .tg:after{content:"";position:absolute;right:2px;top:2px;width:13px;height:13px;border-radius:50%;background:#fff}
+.adm .nm{color:#0a66ff;font-weight:600}.adm .g{color:#67788a}
+.adm .dt{display:inline-block;width:8px;height:8px;border-radius:50%;background:#aab4bd;margin-right:7px}
+.adm tfoot td{font-weight:700;background:#f8fafb;border-right:0}
+.adm .mini{width:40px;height:40px;border-radius:6px;object-fit:cover;display:block}
+.ads{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin-top:20px}
+.ad{background:#fff;border-radius:16px;box-shadow:var(--sh);overflow:hidden;font-size:13px}
+.ad .hd{display:flex;gap:9px;align-items:center;padding:11px 12px}.ad .hd b{display:block;font-size:13px}.ad .hd small{color:var(--soft);font-size:11.5px}
+.ad .im{aspect-ratio:4/5;overflow:hidden;position:relative;background:#000}.ad .im img{width:100%;height:100%;object-fit:cover}
+.ad .im span{position:absolute;left:12px;right:12px;bottom:12px;color:#fff;font-weight:700;font-size:16px;line-height:1.2;text-shadow:0 2px 12px rgba(0,0,0,.8)}
+.ad .cta{display:flex;justify-content:space-between;align-items:center;padding:11px 12px;background:#f5f5f7;font-weight:600}
+.ad .cta span{background:#0a66ff;color:#fff;border-radius:7px;padding:6px 12px;font-size:12.5px}
+.ad p{padding:10px 12px 14px;color:var(--mute);line-height:1.35}
+
+/* calendario */
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;min-width:780px}
+.sem,.dia .nu em{display:none}
+.dh{font-size:12px;color:var(--soft);font-weight:600;padding:0 6px 2px}
+.dia{background:#fff;border-radius:16px;padding:12px;min-height:124px;display:flex;flex-direction:column;gap:6px;box-shadow:var(--sh);text-align:left;transition:transform .3s,opacity .3s,box-shadow .3s}
+.dia:hover{transform:translateY(-3px)}.dia.off{opacity:.22}.dia.sel{box-shadow:0 0 0 2px var(--pj),var(--sh)}
+.dia .nu{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--soft);font-weight:600}
+.dia .nu i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.dia p{font-size:13px;line-height:1.28;font-weight:500}
+.dia small{margin-top:auto;font-size:11.5px;color:var(--soft);font-weight:600}
+.hoja{position:sticky;top:24px}
+.calw{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start}
+@media(max-width:1100px){.calw{grid-template-columns:1fr}.hoja{position:static}}
+/* entregables */
+.pdfc{padding:0;overflow:hidden;display:grid;grid-template-columns:150px 1fr}
+.pdfc .cv{background:var(--ink);position:relative;min-height:200px}.pdfc .cv img{position:absolute;inset:0;width:100%;height:62%;object-fit:cover}.pdfc .cv b{position:absolute;left:12px;right:12px;bottom:12px;color:#fff;font-size:13px;line-height:1.15}
+.pdfc .tx{padding:24px;display:flex;flex-direction:column;gap:8px;justify-content:center}
+.tree{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:12.5px;line-height:1.9;padding:18px 22px;color:#1d1d1f;white-space:pre}
+.tree span{color:var(--soft)}
+/* celular */
+@media(max-width:780px){.shell{display:block}
+aside{width:auto;height:auto;position:sticky;top:0;border-right:0;border-bottom:1px solid var(--line);padding:9px 14px;z-index:30;overflow:visible;background:rgba(255,255,255,.86)}
+.marca{padding:0}.marca>div{min-width:0}.marca small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hb{display:grid;place-items:center;margin-left:auto;width:42px;height:42px;border-radius:13px;background:rgba(0,0,0,.06);font-size:21px;flex:none}
+.hb .x,aside.ab .hb .m{display:none}aside.ab .hb .x{display:block}
+.menu{display:none;padding:12px 0 8px;max-height:calc(100dvh - 62px);overflow:auto;overscroll-behavior:contain}
+aside.ab .menu{display:block;animation:baja .22s ease}
+@keyframes baja{from{opacity:0;transform:translateY(-6px)}}
+.menu .nl{padding:10px 9px;font-size:16px;gap:13px;border-radius:13px}.menu .tile{width:34px;height:34px;border-radius:9px;font-size:17px}
+.vel{display:none;position:fixed;inset:0;background:rgba(0,0,0,.28);z-index:25}aside.ab~.vel{display:block}
+.g2,.g3{grid-template-columns:1fr}main{padding-top:24px}
+.calw{grid-template-columns:minmax(0,1fr)}.cal{min-width:0;grid-template-columns:1fr;gap:8px}.dh{display:none}
+.sem{display:block;font-size:13px;font-weight:700;padding:16px 4px 2px}.sem:first-of-type{padding-top:0}
+.dia{min-height:0;display:grid;grid-template-columns:62px 1fr;gap:2px 10px;padding:12px 14px;align-items:start}.dia:hover{transform:none}
+.dia .nu{grid-row:1/3;flex-direction:column;align-items:flex-start;gap:6px;font-size:13px;color:var(--ink)}.dia .nu em{display:inline;font-style:normal;color:var(--soft)}
+.dia p{font-size:14.5px}.dia small{margin:0}
+.flujo{flex-direction:column;overflow:visible;gap:14px;padding:4px 2px}.flujo .pq{display:none}
+.paso{display:grid;grid-template-columns:34px 1fr;gap:0 12px;text-align:left;padding:0;min-width:0;align-items:center}
+.paso .pt{margin:0;grid-row:1/3}.paso b{font-size:14.5px}.paso small{grid-column:2;font-size:13px}
+.paso:before{top:-14px;left:16px;width:2px;height:14px}
+.adm .tabs{overflow-x:auto;scrollbar-width:none}.adm .tabs button{white-space:nowrap;flex:none;padding:11px 13px}}
+#app svg.lucide{flex-shrink:0}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside>
+  <div class="marca"><img class="av" src="../img/icono.png" alt=""><div><b>Piensa y Hazte Rápido</b><small id="donde">Sala de estrategia</small></div><button class="hb" id="hb" aria-label="Abrir menú" aria-expanded="false"><i data-lucide="menu" class="m"></i><i data-lucide="x" class="x"></i></button></div>
+  <div class="menu"><nav id="nav"></nav>
+  <div class="sep ext">Ya construido</div>
+  <a class="nl ext" href="../" target="_blank"><span class="tile"><i data-lucide="globe"></i></span>Página oficial · cálida</a>
+  <a class="nl ext" href="../editorial/" target="_blank"><span class="tile"><i data-lucide="newspaper"></i></span>Página oficial · editorial</a>
+  <a class="nl ext" href="../sistema/" target="_blank"><span class="tile"><i data-lucide="lock-keyhole"></i></span>Sistema interno</a></div>
+</aside>
+<div class="vel" id="vel"></div>
+<main><div class="in" id="app"></div></main>
+</div>
+<script src="datos.js"></script>
+<script>
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)], app = $("#app");
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const ic = (n) => `<i data-lucide="${n}"></i>`;
+const NAV = [["#/", "Proyecto", "layout-grid"], ["#/ofertas", "Ofertas", "gem"], ["#/funnels", "Funnels", "filter"], ["#/trafico", "Tráfico pago", "megaphone"], ["#/contenido", "Contenido", "clapperboard"], ["#/calendario", "Calendario", "calendar-days"], ["#/servicios", "Servicios", "crown"], ["#/entregables", "Entregables", "folder-down"]];
+const F = (id) => FUNNELS.find((f) => f.id === id), O = (id) => OFERTAS.find((o) => o.id === id);
+const corto = (f) => f.nombre.replace("Funnel ", "");
+const lista = (a) => `<ul class="ok">${a.map((x) => `<li>${ic("check")}<span>${esc(x)}</span></li>`).join("")}</ul>`;
+const RT = { "Demostración": "cerebro", Mito: "mito", Tutorial: "neuro", Historia: "myriam", "Objeción": "comite", Autoridad: "myriam", "Detrás de cámaras": "neuro", "Invitación": "cerebro" };
+const thumb = (fi, vi) => `../img/reel_${RT[FUNNELS[fi].videos[vi].t] || "cerebro"}.jpg`;
+const flujo = (pasos) => `<div class="flujo" style="--n:${pasos.length}"><span class="pq"></span>${pasos.map(([a, b], i) => `<div class="paso" style="--i:${i}"><span class="pt">${i + 1}</span><b>${esc(a)}</b>${b ? `<small>${esc(b)}</small>` : ""}</div>`).join("")}</div>`;
+const st = { vista: "pc", adm: "camp", camp: null, cal: "todos", dia: null, demo: 0 };
+
+const V = {};
+V.inicio = () => `
+  <div class="hero up"><img src="${IMG}hero.jpg" alt=""><div><span class="chip p">Vista previa</span>
+    <h1 style="margin-top:18px">Piensa y Hazte Rápido. <i>Toda la marca, en una sala.</i></h1>
+    <p>${esc(MARCA.frase)} Ofertas, clienta ideal, embudos, anuncios, contenido y calendario, armados con el método BEmarca.</p>
+    <a class="btn" href="#/ofertas">Empezar por las ofertas ${ic("arrow-right")}</a></div></div>
+  <div class="card dk up" style="margin-bottom:16px"><span class="chip p">Actualizado · 13 de diciembre</span><h2 style="margin:14px 0 6px">Lo que ya está armado. <i>Toca cada punto.</i></h2>${PEDIDOS.map(([a, b, h]) => `<a href="${h}" class="row" style="align-items:flex-start;gap:14px;border-top:1px solid rgba(255,255,255,.12);color:inherit;text-decoration:none">${ic("check")}<span style="flex:1"><b>${esc(a)}</b><br><span class="mut sm">${esc(b)}</span></span>${ic("chevron-right")}</a>`).join("")}<p class="mut sm" style="margin-top:16px;border-top:1px solid rgba(255,255,255,.12);padding-top:16px"><b style="color:#fff">Reglas fijas.</b> ${ANTES.map(esc).join(" · ")}.</p></div>
+  <div class="grid g2 up" style="margin-bottom:56px"><div class="card"><span class="cap">Posicionamiento</span><p style="font-size:26px;font-weight:700;letter-spacing:-.028em;line-height:1.12;margin:10px 0 12px">“${esc(MARCA.frase)}”</p><p class="mut">${esc(MARCA.posicion)}</p><p class="mut sm" style="margin-top:12px">${esc(MARCA.quien)}</p></div>
+    <div class="card"><span class="cap">Cómo se vende</span><p style="font-size:26px;font-weight:700;letter-spacing:-.028em;line-height:1.12;margin:10px 0 12px">“${esc(MARCA.papel)}”</p><p class="mut">${esc(MARCA.orden)}</p><p class="sm" style="margin-top:12px">Llamado en el contenido: escribir <span class="kw">${esc(MARCA.llamado)}</span>.</p><a class="lk sm" style="margin-top:12px;display:inline-flex" href="#/contenido">Ver el contenido ${ic("arrow-right")}</a></div></div>
+  <h2 class="up">La escalera. <i>De gratis a acompañamiento.</i></h2><p class="sub">Cada persona prueba gratis y sube solo si le sirve.</p>
+  <div class="card up">${flujo([["Prueba gratis", "$0"], ["Créditos", "desde $24.900"], ["Pago directo", "$49.900"], ["Con Myriam", "desde $120.000"], ["Profesional y colegios", "por acuerdo"]])}</div>
+  <h2 class="up" style="margin-top:56px">Las áreas. <i>Entra a cada una.</i></h2><p class="sub">Todo lo construido, para verlo.</p>
+  <div class="grid g3">${NAV.slice(1).map(([h, l, i], k) => { const d = { "#/ofertas": `${OFERTAS.length} ofertas con su clienta ideal`, "#/funnels": `${FUNNELS.length} embudos con página, videos y chat`, "#/trafico": `${CAMPANAS.length} campañas, ${CONJUNTOS.flat().length} conjuntos`, "#/contenido": `${TIPOS.length} tipos de video, ${TEMAS.length} temas y ${GANCHOS.length} ganchos`, "#/calendario": "28 días de contenido", "#/servicios": `${SERVICIOS.length} servicios con Myriam`, "#/entregables": "Lo que falta crear" }[h];
+    return `<a class="card area hov up" style="--d:${k * .05}s" href="${h}"><span class="tile" style="background:var(--pj)">${ic(i)}</span><div><b>${l}</b><span class="mut">${d}</span></div></a>`; }).join("")}</div>
+  <div class="card up" style="margin-top:16px"><h3>Por confirmar. <i>Antes de salir.</i></h3><div class="grid g2" style="margin-top:16px;gap:10px 30px">${CONFIRMAR.map((x) => `<div style="display:flex;gap:10px">${ic("circle-dashed")}<span>${esc(x)}</span></div>`).join("")}</div></div>`;
+
+V.ofertas = () => `<h1 class="up">Ofertas. <i>Seis, de gratis a institucional.</i></h1><p class="sub">Con los precios que ya están publicados y los de la propuesta de tarifas. Lo no confirmado está marcado.</p>
+  <div class="grid g2">${OFERTAS.map((o, k) => `<a class="card of hov up" style="--d:${k * .06}s" href="#/oferta/${o.id}"><span class="chip ${o.ganador ? "p" : "k"} st">${o.ganador ? "Ganadora" : esc(o.tipo)}</span>
+    <div class="ft"><img src="${IMG}${o.foto}.jpg" alt=""></div><div class="bd"><h2>${esc(o.nombre)}</h2><p class="mut" style="font-size:17px">${esc(o.frase)}</p>${o.cl ? `<p class="sm" style="margin-top:10px"><span class="soft">Promesa.</span> <b>${esc(o.cl.promesa)}</b></p>` : ""}
+    <div style="display:flex;align-items:baseline;gap:10px;margin-top:auto;padding-top:16px"><span class="pr">${o.precio}</span><span class="soft sm">${esc(o.precioNota)}</span></div></div></a>`).join("")}</div>
+  <h2 class="up" style="margin:56px 0 6px">La clienta. <i>En quién se convierte.</i></h2><p class="sub">${esc(CLIENTAS.idea)}</p>
+  <div class="card dk up" style="margin-bottom:16px"><span class="cap">La creencia que une toda la escalera</span><p style="font-size:clamp(20px,2.4vw,26px);font-weight:700;letter-spacing:-.025em;line-height:1.15;margin-top:10px">“${esc(CLIENTAS.madre)}”</p><p class="mut" style="margin-top:14px">${esc(CLIENTAS.matiz)}</p></div>
+  <div class="card up" style="padding-top:8px;padding-bottom:8px;margin-bottom:16px">${OFERTAS.filter((o) => o.cl).map((o) => `<a class="row" style="gap:14px;flex-wrap:wrap" href="#/oferta/${o.id}"><span style="flex:1 1 240px"><b>${esc(o.nombre)}</b><br><span class="mut sm">De “${esc(o.cl.de.toLowerCase())}” a “${esc(o.cl.a.toLowerCase())}”</span></span><span class="chip">${esc(o.cl.promesa)}</span></a>`).join("")}</div>
+  <div class="grid g2"><div class="card up"><h3 style="margin-bottom:14px">Lo que cree hoy.</h3>${CLIENTAS.raiz.map((x) => `<p class="mut" style="margin-bottom:9px">“${esc(x)}”</p>`).join("")}</div>
+    <div class="card up" style="--d:.06s"><h3 style="margin-bottom:14px">Cada oferta es una acción.</h3>${CLIENTAS.accion.map(([a, b]) => `<p style="margin-bottom:10px"><b>${esc(a)}.</b> <span class="mut">${esc(b)}</span></p>`).join("")}<p class="soft sm" style="margin-top:14px">${esc(CLIENTAS.tono)}</p></div></div>
+  <div class="grid g2" style="margin-top:16px"><div class="card up"><span class="cap">Frase para contenido</span><p style="font-size:20px;font-weight:700;letter-spacing:-.02em;line-height:1.2;margin-top:10px">“${esc(CLIENTAS.identidad)}”</p></div><div class="card up" style="--d:.06s"><span class="cap">Cuando digan que es caro</span><p class="mut" style="margin-top:10px">${esc(CLIENTAS.precio)}</p></div></div>
+  <h2 class="up" style="margin:56px 0 6px">Cómo se paga. <i>Una vez o cada mes.</i></h2><p class="sub">Todos los precios, en una tabla.</p>
+  <div class="card up" style="padding-top:8px;padding-bottom:8px">${PAGOS.map(([a, b, c]) => `<div class="row" style="gap:14px;flex-wrap:wrap"><span style="flex:1 1 240px"><b>${esc(a)}</b><br><span class="mut sm">${esc(b)}</span></span><span class="chip ${c === "Cada mes" ? "p" : ""}">${esc(c)}</span></div>`).join("")}</div>
+  `;
+
+const clientaHTML = (o) => { const c = o.cl; if (!c) return ""; const fila = (a, b, i) => `<div class="row" style="gap:14px;flex-wrap:wrap;align-items:flex-start"><span style="flex:1 1 240px" class="mut">“${esc(a)}”</span><span style="flex:1 1 240px;display:flex;gap:10px">${ic(i)}<b>${esc(b)}</b></span></div>`;
+  return `<h2 class="up" style="margin:56px 0 6px">La clienta. <i>En quién se convierte.</i></h2><p class="sub">Propuesta de la agencia por oferta. Se confirma con el equipo de PHR.</p>
+  <div class="grid g2"><div class="card up"><span class="cap">Hoy es</span><p style="font-size:24px;font-weight:700;letter-spacing:-.025em;line-height:1.15;margin-top:10px">${esc(c.de)}</p></div><div class="card dk up" style="--d:.06s"><span class="cap">Después es</span><p style="font-size:24px;font-weight:700;letter-spacing:-.025em;line-height:1.15;margin-top:10px">${esc(c.a)}</p><p class="mut" style="margin-top:10px">Promesa de esta oferta: ${esc(c.promesa)}</p></div></div>
+  <div class="grid g2" style="margin-top:16px"><div class="card up"><h3 style="margin-bottom:10px">Quién es.</h3><p class="mut">${esc(c.quien)}</p><p class="mut" style="margin-top:12px"><b style="color:var(--ink,inherit)">Quiere ser.</b> ${esc(c.aspira)}</p></div><div class="card up" style="--d:.06s"><h3 style="margin-bottom:10px">Lo que le duele de verdad.</h3><p class="mut">${esc(c.dolor)}</p></div></div>
+  <div class="grid g2" style="margin-top:16px"><div class="card up"><h3 style="margin-bottom:14px">Es para ti si…</h3>${lista(c.si)}</div><div class="card up" style="--d:.06s"><h3 style="margin-bottom:14px">No es para ti si…</h3><div style="display:grid;gap:11px">${c.no.map((x) => `<div style="display:flex;gap:10px">${ic("x")}<span>${esc(x)}</span></div>`).join("")}</div></div></div>
+  <div class="card up" style="margin-top:16px;padding-bottom:8px"><h3 style="margin-bottom:4px">Ya sé lo que estás pensando.</h3><p class="mut sm" style="margin-bottom:6px">Sus excusas, dichas en voz alta, y qué se le responde.</p>${c.excusas.map(([a, b]) => fila(a, b, "corner-down-right")).join("")}</div>
+  <div class="card up" style="margin-top:16px;padding-bottom:8px"><h3 style="margin-bottom:4px">Lo que cree. Lo que tiene que creer.</h3>${c.creencias.map(([a, b]) => fila(a, b, "arrow-right")).join("")}</div>
+  ${c.nota ? `<p class="soft sm up" style="margin:14px 0 0">${esc(c.nota)}</p>` : ""}${c.cierre ? `<p class="soft sm up" style="margin:8px 0 0">Frase de cierre, al final y no como titular: “${esc(c.cierre)}”</p>` : ""}${c.sub ? `<p class="soft sm up" style="margin:8px 0 0">Subtítulo sugerido: “${esc(c.sub)}”</p>` : ""}
+  <h2 class="up" style="margin:56px 0 16px">La oferta. <i>Lo que recibe.</i></h2>`; };
+V.oferta = (id) => { const o = O(id); if (!o) return V.ofertas(); const f = F(id);
+  return `<a class="lk sm" href="#/ofertas">${ic("chevron-left")}Infoproductos</a>
+  <div class="up" style="margin:14px 0 8px"><span class="chip ${o.ganador ? "p" : "k"}">${o.ganador ? "Oferta ganadora" : esc(o.tipo)}</span><h1 style="margin-top:14px">${esc(o.nombre)}.</h1><p style="font-size:clamp(22px,2.6vw,30px);font-weight:700;letter-spacing:-.028em;line-height:1.12;color:var(--soft);max-width:760px;margin-top:6px">${esc(o.frase)}</p><p class="sub">${esc(o.que)}</p></div>
+  <div class="up" style="border-radius:var(--r);overflow:hidden;aspect-ratio:21/9;margin-bottom:16px"><img src="${IMG}${o.foto}.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 24%"></div>
+  ${o.id === "prueba" ? `<div class="card dk up" style="margin-bottom:16px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap"><div style="flex:1 1 300px"><span class="chip p">Ya existe</span><h2 style="margin:12px 0 6px">La app. <i>Funcionando.</i></h2><p class="mut">Entra y mira los ejercicios reales.</p></div><a class="btn" href="https://piensayhazterapido.com" target="_blank">Abrir la app ${ic("arrow-up-right")}</a></div>` : ""}${clientaHTML(o)}<div class="grid g2"><div class="card dk up"><span class="cap">Lo que recibe</span><div style="margin:16px 0 24px;display:grid;gap:11px">${o.incluye.map((x) => `<div style="display:flex;gap:10px">${ic("check")}<span>${esc(x)}</span></div>`).join("")}</div>
+      <span class="cap">De regalo</span><div style="margin:16px 0 4px;display:grid;gap:11px">${o.regalos.map((x) => `<div style="display:flex;gap:10px">${ic("gift")}<span>${esc(x)}</span></div>`).join("")}</div>
+      <div class="row" style="margin-top:20px;border-top:1px solid rgba(255,255,255,.12);padding-top:20px"><span class="pr">${o.precio}</span><span class="mut sm" style="text-align:right">${esc(o.precioNota)}</span></div></div>
+    <div style="display:grid;gap:16px"><div class="card up" style="--d:.06s"><span class="cap">El lenguaje de venta</span><p style="font-size:24px;font-weight:700;letter-spacing:-.025em;line-height:1.15;margin-top:10px">“${esc(o.lenguaje)}”</p></div>
+      <div class="card up" style="--d:.12s"><h3 style="margin-bottom:14px">Por qué funciona.</h3>${lista(o.porque)}</div>
+      <div class="card up" style="--d:.18s"><div class="row" style="padding:0"><span><span class="cap">Siguiente escalón</span><br><b style="font-size:17px">${esc(o.sube)}</b></span>${f ? `<a class="btn" href="#/funnel/${f.id}">Ver su funnel ${ic("arrow-right")}</a>` : ""}</div></div></div></div>`; };
+
+V.funnels = () => `<h1 class="up">Funnels. <i>Un embudo por oferta.</i></h1><p class="sub">Cada uno tiene su página real, sus videos, sus regalos y el chat que cierra la venta.</p>
+  <div class="grid g2">${FUNNELS.map((f, k) => `<a class="card of hov up" style="--d:${k * .06}s" href="#/funnel/${f.id}"><div class="ft"><img src="${IMG}${f.foto}.jpg" alt=""></div><div class="bd"><span class="kn">${esc(f.oferta)}</span><h2>${esc(f.nombre)}</h2><p class="mut">${esc(f.meta)}</p>
+    <div style="display:flex;gap:8px;margin-top:auto;padding-top:16px;flex-wrap:wrap"><span class="chip">${f.videos.length} videos</span><span class="chip">${f.regalos.length} regalos</span><span class="chip">${CAMPANAS.filter((c) => c.f === f.id).length} campañas</span></div></div></a>`).join("")}</div>`;
+
+const vistaHTML = (f) => st.vista === "pc" ? `<div class="esc-d"><div class="mac"><div class="bar"><b></b><b></b><b></b><span class="url">piensayhazterapido.com/${f.id}</span></div><div class="frw" id="frw"><iframe class="fr" id="fr" src="funnel.html?f=${f.id}" loading="lazy" title="Página"></iframe></div></div></div>`
+  : `<div class="iph"><div class="sc"><iframe src="funnel.html?f=${f.id}" title="Página en celular"></iframe></div></div>`;
+function ajusta() { const w = $("#frw"), fr = $("#fr"); if (!w || !fr) return; const k = w.getBoundingClientRect().width / 1200; fr.style.transform = `scale(${k})`; w.style.height = 760 * k + "px"; }
+
+V.funnel = (id) => { const f = F(id); if (!f) return V.funnels(); const p = f.pagina, fi = FUNNELS.indexOf(f);
+  return `<a class="lk sm" href="#/funnels">${ic("chevron-left")}Funnels</a>
+  <div class="up" style="margin:14px 0 26px"><span class="kn">${esc(f.oferta)}</span><h1 style="margin-top:6px">${esc(f.nombre)}. <i>De principio a fin.</i></h1><p class="sub" style="margin-bottom:0">${esc(f.meta)}</p></div>
+  <div class="card up">${flujo(f.ruta.map((r) => [r]))}</div>
+
+  <section class="blk"><header><div><span class="kn">Paso 1</span><h2>La página. <i>Así se va a ver.</i></h2></div><div class="seg" id="segv"><button class="${st.vista === "pc" ? "on" : ""}" data-vista="pc">Computador</button><button class="${st.vista === "cel" ? "on" : ""}" data-vista="cel">Celular</button></div></header>
+    <div class="pv"><div class="vista up" id="vista">${vistaHTML(f)}</div>
+      <div class="card up" style="--d:.08s"><div class="row" style="padding:0 0 12px"><h3>Qué lleva. <i>Pieza por pieza.</i></h3><a class="lk sm" href="funnel.html?f=${f.id}" target="_blank">Abrir la página completa ${ic("arrow-up-right")}</a></div><div class="ans">
+        <div class="an"><span class="tile">${ic("type")}</span><div><b>Titular</b><p class="mut sm">${esc(p.tit)}</p></div></div>
+        <div class="an"><span class="tile">${ic("mouse-pointer-click")}</span><div><b>Botón</b><p class="mut sm">${esc(p.cta)}</p></div></div>
+        <div class="an"><span class="tile">${ic("image")}</span><div><b>Fotografía</b><p class="mut sm">Imagen de la marca. Se reemplaza por fotos reales.</p></div></div>
+        ${p.widgets.map((w) => `<div class="an"><span class="tile" style="background:var(--pj)">${ic("sparkles")}</span><div><b>Widget</b><p class="mut sm">${esc(w)}</p></div></div>`).join("")}
+        </div></div></div></section>
+
+  <section class="blk"><header><div><span class="kn">Paso 2</span><h2>Los videos. <i>Cada uno con su intención.</i></h2></div><div style="display:flex;gap:14px;flex-wrap:wrap" class="sm mut"><span class="ln" style="--c:#1d1d1f">Nicho</span><span class="ln" style="--c:var(--pj)">Avatar</span><span class="ln" style="--c:#86868b">Público</span></div></header>
+    <div class="reels">${f.videos.map((v, i) => `<div class="reel up" style="--d:${i * .05}s"><div class="th"><img src="${thumb(fi, i)}" alt=""><span class="chip tp">${esc(v.t)}</span><span class="pl">${ic("play")}</span><div class="gh">${esc(v.h)}</div></div>
+      <div class="inf"><p><b>Intención.</b> <span class="mut">${esc(v.i)}</span></p><div class="ln" style="--c:#1d1d1f"><div><b>Nicho</b>${esc(v.n)}</div></div><div class="ln" style="--c:var(--pj)"><div><b>Avatar</b>${esc(v.a)}</div></div><div class="ln" style="--c:#86868b"><div><b>Público</b>${esc(v.p)}</div></div></div></div>`).join("")}</div></section>
+
+  <section class="blk"><header><div><span class="kn">Paso 3</span><h2>Regalos y chat. <i>Aquí se cierra la venta.</i></h2></div></header>
+    <div class="grid g2" style="align-items:start"><div style="display:grid;gap:16px"><div class="card up"><h3 style="margin-bottom:6px">Regalos con palabra clave.</h3><p class="mut sm" style="margin-bottom:6px">Ella comenta la palabra y el chat le entrega el regalo.</p>
+        ${f.regalos.map((r) => `<div class="lm"><span class="doc"><img src="${IMG}${f.foto}.jpg" alt=""><span>${r.f.endsWith(".zip") ? "ZIP" : "PDF"}</span></span><div style="flex:1"><b>${esc(r.n)}</b><p class="mut sm">${esc(r.d)}</p><p class="sm" style="margin-top:6px">Palabra <span class="kw">${esc(r.k)}</span></p></div><a class="btn g" href="entregables/${r.f}" target="_blank">Abrir</a></div>`).join("")}</div>
+      <div class="card up" style="--d:.08s"><h3 style="margin-bottom:14px">Después del chat.</h3>${flujo([["Comenta"], ["Recibe el regalo"], ["Entra al sistema"], ["Compra o recordatorio"]])}<p class="mut sm" style="margin-top:12px">Cada contacto queda guardado en el sistema interno con el funnel del que vino.</p></div></div>
+      <div class="up" style="--d:.1s"><div class="tel"><div class="sc"><div class="hd"><img class="av" style="width:30px;height:30px" src="../img/icono.png" alt="">Piensa y Hazte Rápido</div><div class="bd">${f.chat.map(([q, t], i) => `<div class="bu ${q}" style="animation-delay:${.4 + i * .7}s">${esc(t)}</div>`).join("")}</div></div></div><p class="soft xs" style="text-align:center;margin-top:14px">Guion del chat automático. Se conecta al lanzar.</p></div></div></section>
+  <div style="display:flex;gap:10px;margin-top:40px;flex-wrap:wrap"><a class="btn" href="#/trafico" data-camp="${f.id}">Ver sus campañas ${ic("arrow-right")}</a><a class="btn g" href="#/calendario">Ver el calendario</a></div>`; };
+
+/* ---------- Tráfico pago ---------- */
+const adsDe = (c) => { const f = F(c.f), vs = f.videos.filter((v) => c.cre.includes(v.t)); return (vs.length ? vs : f.videos.slice(0, 2)).map((v) => ({ v, f, c, vi: f.videos.indexOf(v) })); };
+function admHTML() { const cs = CAMPANAS.map((c, i) => ({ ...c, i })), vis = st.camp == null ? cs : cs.filter((c) => c.i === st.camp), tot = cs.reduce((s, c) => s + c.pres, 0);
+  const cab = (cols) => `<thead><tr><th style="width:34px"></th><th style="width:52px">Act.</th>${cols.map((c) => `<th>${c}</th>`).join("")}</tr></thead>`, vac = '<td class="g">—</td>';
+  let tabla = "", extra = "";
+  if (st.adm === "camp") tabla = `<table>${cab(["Campaña", "Entrega", "Objetivo", "Presupuesto", "Resultados", "Alcance", "Costo por resultado", "Importe gastado"])}<tbody>${cs.map((c) => `<tr class="f ${st.camp === c.i ? "on" : ""}" data-campi="${c.i}"><td><span class="cb"></span></td><td><span class="tg"></span></td><td class="nm">${esc(c.n)}</td><td><span class="dt"></span>En borrador</td><td>${esc(c.obj)}</td><td>$${c.pres}.00<br><span class="g">Diario</span></td>${vac}${vac}<td>${vac.slice(14, -5)}<br><span class="g">Meta: ${esc(c.meta.split(" ").slice(1).join(" "))}</span></td><td>$0.00</td></tr>`).join("")}</tbody>
+      <tfoot><tr><td colspan="3" style="padding-left:98px">Resultados de ${cs.length} campañas</td><td></td><td></td><td>$${tot}.00<br><span class="g" style="font-weight:400">Diario · ≈ $${(tot * 30).toLocaleString("en-US")} al mes</span></td><td>—</td><td>—</td><td>—</td><td>$0.00</td></tr></tfoot></table>`;
+  if (st.adm === "conj") tabla = `<table>${cab(["Conjunto de anuncios", "Campaña", "Entrega", "Público", "Ubicaciones", "Países", "Presupuesto", "Resultados"])}<tbody>${vis.flatMap((c) => CONJUNTOS[c.i].map((k) => `<tr class="f" data-campi="${c.i}" data-ir="ads"><td><span class="cb"></span></td><td><span class="tg"></span></td><td class="nm">${esc(k.n)}</td><td class="g">${esc(c.n)}</td><td><span class="dt"></span>En borrador</td><td>${esc(k.pub)}</td><td>${esc(k.ubi)}</td><td>${esc(c.pais)}</td><td>$${k.p}.00<br><span class="g">Diario</span></td>${vac}</tr>`)).join("")}</tbody></table>`;
+  if (st.adm === "ads") { const ads = vis.flatMap(adsDe);
+    tabla = `<table>${cab(["Anuncio", "Conjunto de anuncios", "Entrega", "Formato", "Texto principal", "Botón", "Resultados"])}<tbody>${ads.map((a) => `<tr class="f"><td><span class="cb"></span></td><td><span class="tg"></span></td><td><div style="display:flex;gap:10px;align-items:center"><img class="mini" src="${thumb(FUNNELS.indexOf(a.f), a.vi)}" alt=""><span class="nm">${esc(a.v.t)} · ${esc(corto(a.f))}</span></div></td><td class="g">${esc(CONJUNTOS[a.c.i][0].n)}</td><td><span class="dt"></span>En borrador</td><td>Reel 9:16</td><td style="max-width:260px">${esc(a.v.h)}</td><td>${BOTON[a.c.obj]}</td>${vac}</tr>`).join("")}</tbody></table>`;
+    extra = `<h2 style="margin:44px 0 6px">Así se ven. <i>En el celular de la persona.</i></h2><p class="sub" style="margin-bottom:0">Vista previa de cada anuncio con su texto y su botón.</p><div class="ads">${ads.map((a, i) => `<div class="ad up" style="--d:${i * .04}s"><div class="hd"><img class="av" style="width:32px;height:32px" src="../img/icono.png" alt=""><div><b>Piensa y Hazte Rápido</b><small>Publicidad</small></div></div><div class="im"><img src="${thumb(FUNNELS.indexOf(a.f), a.vi)}" alt=""><span>${esc(a.v.h)}</span></div><div class="cta">${esc(a.f.oferta.split(" · ")[0])}<span>${BOTON[a.c.obj]}</span></div><p>${esc(a.v.i)} Para: ${esc(a.v.a.toLowerCase())}.</p></div>`).join("")}</div>`; }
+  const sel = st.camp != null ? CAMPANAS[st.camp] : null, nC = vis.reduce((s, c) => s + CONJUNTOS[c.i].length, 0), nA = vis.flatMap(adsDe).length;
+  return `<div class="adm"><div class="top"><span class="lg">${ic("infinity")}</span><b style="font-size:15px">Administrador de anuncios</b><span class="acc">Piensa y Hazte Rápido ${ic("chevron-down")}</span><span class="nota">Muestra · presupuestos y metas propuestos, sin resultados</span></div>
+    <div class="tabs"><button class="${st.adm === "camp" ? "on" : ""}" data-adm="camp">${ic("folder")} Campañas${sel ? " <em>1 seleccionada</em>" : ""}</button><button class="${st.adm === "conj" ? "on" : ""}" data-adm="conj">${ic("layout-grid")} Conjuntos de anuncios <span class="g">${nC}</span></button><button class="${st.adm === "ads" ? "on" : ""}" data-adm="ads">${ic("image")} Anuncios <span class="g">${nA}</span></button></div>
+    <div class="acts"><span class="cr">+ Crear</span><span class="bt">Duplicar</span><span class="bt">Editar</span><span class="bt">Pruebas A/B</span>${sel ? `<span class="bt" data-campi="-1" style="cursor:pointer;background:#e3eeff;color:#0a66ff">${esc(sel.n)} ✕</span>` : ""}<span class="bt" style="margin-left:auto">Este mes ${ic("chevron-down")}</span></div>
+    <div class="sc">${tabla}</div></div>
+    ${sel && st.adm !== "ads" ? `<div class="grid g2 up" style="margin-top:16px"><div class="card"><span class="kn">${esc(F(sel.f).nombre)}</span><h3 style="margin:6px 0 12px">${esc(sel.n)}</h3><div class="row"><span class="mut">Objetivo</span><b>${esc(sel.obj)}</b></div><div class="row"><span class="mut">Público</span><b style="text-align:right">${esc(sel.pub)}</b></div><div class="row"><span class="mut">Países</span><b>${esc(sel.pais)}</b></div><div class="row"><span class="mut">Meta</span><b>${esc(sel.meta)}</b></div><div class="row"><span class="mut">Videos</span><b>${esc(sel.cre)}</b></div></div>
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;gap:16px"><div><h3>Siguiente nivel. <i>Conjuntos y anuncios.</i></h3><p class="mut" style="margin-top:8px">Esta campaña tiene ${CONJUNTOS[st.camp].length} conjunto(s) y ${adsDe({ ...sel, i: st.camp }).length} anuncio(s).</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn k" data-adm="conj">Ver conjuntos</button><button class="btn" data-adm="ads">Ver anuncios</button><a class="btn g" href="#/funnel/${sel.f}">Ver el funnel</a></div></div></div>` : ""}${extra}`; }
+V.trafico = () => `<h1 class="up">Tráfico pago. <i>Así se verá tu cuenta.</i></h1><p class="sub">Tres niveles, igual que en Meta: campañas, conjuntos de anuncios y anuncios. Toca una campaña para entrar.</p>
+  <div id="adm" class="up">${admHTML()}</div>
+  <h2 style="margin:56px 0 6px">La estrategia. <i>Cómo se escala.</i></h2><p class="sub">Tres fases, sin tocar nada antes de tiempo.</p>
+  <div class="card up">${flujo([["Probar", "2 semanas"], ["Quedarse con lo que sirve", "apagar lo caro"], ["Escalar", "un país por vez"]])}</div>
+  <div class="grid g2" style="margin-top:16px">${ESTRATEGIA.map(([t, d], k) => `<div class="card up" style="--d:${k * .04}s"><h3 style="margin-bottom:8px">${esc(t)}</h3><p class="mut">${esc(d)}</p></div>`).join("")}
+    <div class="card dk up"><span class="cap">Dónde pautamos</span><p style="font-size:24px;font-weight:700;letter-spacing:-.025em;line-height:1.2;margin-top:10px">${PAISES}</p></div></div>`;
+
+/* ---------- Calendario ---------- */
+const GRABAR = { Reel: "Video vertical de 20 a 40 segundos, hablando a cámara. Gancho en los primeros 2 segundos.", Carrusel: "De 6 a 8 imágenes con una idea por imagen. La última lleva el llamado a la acción.", Historias: "De 4 a 6 historias seguidas, sin editar, con una encuesta o caja de preguntas.", Foto: "Una foto real con un texto corto contando el momento.", "En vivo": "20 a 30 minutos. Avisar el día anterior en historias.", Clase: "Dos horas en vivo. Al final se presenta Espejo." };
+function hojaHTML() { if (st.dia == null) return `<div class="card hoja"><span class="tile" style="background:var(--pj)">${ic("pointer")}</span><h3 style="margin:14px 0 6px">Toca un día.</h3><p class="mut">Verás qué grabar, a qué funnel empuja y con qué palabra se activa el chat.</p></div>`;
+  const [s, d] = st.dia, [t, idea, fid] = SEMANAS[s].dias[d], f = F(fid);
+  return `<div class="card hoja up"><span class="cap">Día ${s * 7 + d + 1} · ${DIAS[d]}</span><h3 style="font-size:22px;line-height:1.15;margin:8px 0 14px">${esc(idea)}</h3><div class="row"><span class="mut">Formato</span><b>${esc(t)}</b></div><div class="row"><span class="mut">Funnel</span><b>${esc(corto(f))}</b></div><div class="row"><span class="mut">Palabra</span><span class="kw">${esc(f.regalos[0].k)}</span></div>
+    <p class="mut sm" style="margin:14px 0"><b style="color:var(--ink)">Qué grabar.</b> ${esc(GRABAR[t] || "")}</p><a class="btn" href="#/funnel/${fid}">Ver el funnel ${ic("arrow-right")}</a></div>`; }
+const calHTML = () => `<div style="overflow-x:auto;padding:4px 4px 12px"><div class="cal">${DIAS.map((d) => `<div class="dh">${d}</div>`).join("")}${SEMANAS.map((s, si) => `<div class="sem">${esc(s.tema)}</div>` + s.dias.map(([t, idea, f], di) => `<button class="dia ${st.cal !== "todos" && st.cal !== f ? "off" : ""} ${st.dia && st.dia[0] === si && st.dia[1] === di ? "sel" : ""}" style="--c:${f === "prueba" ? "var(--pj)" : f === "myriam" ? "#FF3D6E" : f === "profesional" ? "#FF9A1F" : "#86868b"}" data-dia="${si},${di}"><span class="nu"><span><em>${DIAS[di]} </em>${si * 7 + di + 1}</span><i></i></span><p>${esc(idea)}</p><small>${esc(t)}</small></button>`).join("")).join("")}</div></div>`;
+V.calendario = () => `<h1 class="up">Calendario. <i>28 días listos para grabar.</i></h1><p class="sub">Cada día dice qué subir y a qué funnel empuja. El viernes siempre lleva palabra clave.</p>
+  <div class="seg up" id="segc" style="margin-bottom:20px;flex-wrap:wrap"><button class="${st.cal === "todos" ? "on" : ""}" data-cal="todos">Todos</button>${FUNNELS.map((f) => `<button class="${st.cal === f.id ? "on" : ""}" data-cal="${f.id}">${esc(corto(f))}</button>`).join("")}</div>
+  <div class="calw up"><div id="cal">${calHTML()}</div><div id="hoja">${hojaHTML()}</div></div>
+  <div class="grid g2" style="margin-top:24px">${SEMANAS.map((s, k) => `<div class="card up" style="--d:${k * .04}s"><span class="cap">Semana ${k + 1}</span><h3 style="margin-top:6px">${esc(s.tema.split(" · ")[1])}</h3></div>`).join("")}</div>
+  <div class="card up" style="margin-top:16px"><h3 style="margin-bottom:14px">Reglas. <i>Para no pensar cada día.</i></h3>${lista(["Tres reels, un carrusel, un día de historias, una foto y un en vivo por semana", "Las derrotas primero: generan más confianza que las victorias", "Un solo llamado a la acción por pieza", "Un día de grabación cubre toda la semana"])}</div>`;
+
+V.contenido = () => `<h1 class="up">Contenido. <i>Lo que PHR ya tiene para contar.</i></h1><p class="sub">Tipos de video, temas, ganchos e ideas, todos sin promesas clínicas.</p>
+  <div class="grid g2 up"><div class="card dk"><span class="cap">Biografía propuesta</span><div style="margin-top:14px;display:grid;gap:6px">${MARCA.bio.map((b, i) => `<span style="${i ? "" : "font-weight:700;font-size:19px"}">${esc(b)}</span>`).join("")}</div><p class="mut sm" style="margin-top:16px">${esc(MARCA.usuario)} · ${esc(MARCA.firma)}</p></div>
+    <div class="card"><span class="cap">Cómo va cada video</span><div style="margin-top:14px">${flujo(FORMATO.map((x) => [x]))}</div><p class="mut sm" style="margin-top:14px">Cortos, naturales y fáciles de grabar. La frase más fuerte va primero. Enseñar antes que inspirar.</p></div></div>
+  <h2 class="up" style="margin:56px 0 6px">Tipos de video. <i>Cada uno con su intención.</i></h2><p class="sub">Cada tipo con su intención y un ejemplo.</p>
+  <div class="grid g3">${TIPOS.map(([n, d, e, i], k) => `<div class="card up" style="--d:${k * .04}s;display:flex;flex-direction:column"><span class="tile" style="background:${k % 3 ? "#1d1d1f" : "var(--pj)"}">${ic(i)}</span><h3 style="margin:14px 0 6px">${esc(n)}</h3><p class="mut sm">${esc(d)}</p><p style="font-weight:600;letter-spacing:-.01em;margin-top:auto;padding-top:14px">“${esc(e)}”</p></div>`).join("")}</div>
+  <h2 class="up" style="margin:56px 0 6px">Formatos de la semana. <i>Un día de grabación.</i></h2><p class="sub">Lo mismo que ves en el calendario, resumido.</p>
+  <div class="card up" style="padding-top:8px;padding-bottom:8px">${FORMATOS.map(([a, b, c]) => `<div class="row" style="gap:14px;flex-wrap:wrap"><span style="flex:1 1 240px"><b>${esc(a)}</b><br><span class="mut sm">${esc(c)}</span></span><span class="chip">${esc(b)}</span></div>`).join("")}</div>
+  <div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap"><a class="btn g" href="#/funnels">Ver los videos de cada funnel</a><a class="btn g" href="#/calendario">Ver los 28 días</a></div>
+  <h2 class="up" style="margin:56px 0 6px">A quién le hablas. <i>Dos personas.</i></h2><p class="sub">Háblale directo: “Si te cuesta concentrarte…”</p>
+  <div class="grid g2">${MARCA.avatares.map((a, k) => `<div class="card up" style="--d:${k * .06}s"><span class="chip ${k ? "" : "p"}">${k ? "Secundaria" : "Principal"}</span><h3 style="margin:12px 0 4px">${esc(a.n)}</h3><p class="sm soft">${esc(a.e)}</p><p class="mut" style="margin-top:10px">${esc(a.d)}</p></div>`).join("")}</div>
+  <h2 class="up" style="margin:56px 0 6px">Cinco pilares. <i>De esto hablan los videos.</i></h2><p class="sub">Cada video cae en uno.</p>
+  <div class="grid g3">${PILARES.map(([n, d, i], k) => `<div class="card up" style="--d:${k * .05}s"><span class="tile" style="background:${k ? "#1d1d1f" : "var(--pj)"}">${ic(i)}</span><h3 style="margin:14px 0 6px">${esc(n)}</h3><p class="mut sm">${esc(d)}</p></div>`).join("")}</div>
+  <h2 class="up" style="margin:56px 0 6px">Tres miniseries. <i>En este orden.</i></h2><p class="sub">Empieza por la primera: es la más fácil de grabar.</p>
+  <div class="grid g3">${MINISERIES.map(([a, b, c], k) => `<div class="card up ${k ? "" : "dk"}" style="--d:${k * .06}s"><span class="chip ${k ? "" : "p"}">${esc(a)}</span><h3 style="margin:12px 0 8px">${esc(b)}</h3><p class="mut sm">${esc(c)}</p></div>`).join("")}</div>
+  <h2 class="up" style="margin:56px 0 6px">Temas. <i>Con su gancho.</i></h2><p class="sub">Cada uno puede ser una serie o varios videos.</p>
+  <div class="card up" style="padding-top:8px;padding-bottom:8px">${TEMAS.map(([t, v, g]) => `<div class="row" style="align-items:flex-start;gap:14px;flex-wrap:wrap"><span style="flex:1 1 240px"><b>${esc(t)}</b><br><span class="mut sm">${esc(v)}</span></span><span style="flex:1 1 240px;font-weight:600;letter-spacing:-.01em">“${esc(g)}”</span></div>`).join("")}</div>
+  <h2 class="up" style="margin:56px 0 6px">Historias. <i>Lo que hace creíble la marca.</i></h2><p class="sub">Siempre con permiso y sin datos de menores.</p>
+  <div class="grid g2">${HISTORIAS.map(([t, l], k) => `<div class="card up" style="--d:${k * .04}s"><h3 style="margin-bottom:14px">${esc(t)}</h3>${lista(l)}</div>`).join("")}</div>
+  <h2 class="up" style="margin:56px 0 6px">${IDEAS.length} ideas de reels. <i>Para no quedarse en blanco.</i></h2><p class="sub">Banco de ideas inicial.</p>
+  <div class="card up"><div class="grid g2" style="gap:10px 30px">${IDEAS.map((x, i) => `<div style="display:flex;gap:10px"><span class="soft sm" style="min-width:22px">${i + 1}</span><span>${esc(x)}</span></div>`).join("")}</div></div>
+  <h2 class="up" style="margin:56px 0 6px">${GANCHOS.length} ganchos. <i>La primera frase.</i></h2><p class="sub">Sin promesas de cura ni diagnóstico.</p>
+  <div class="card up"><div class="grid g2" style="gap:10px 30px">${GANCHOS.map((x, i) => `<div style="display:flex;gap:10px"><span class="soft sm" style="min-width:22px">${i + 1}</span><span>${esc(x)}</span></div>`).join("")}</div></div>
+  <h2 class="up" style="margin:56px 0 6px">Lo que no se muestra. <i>Límites.</i></h2><p class="sub">Por confirmar con el equipo. Hasta entonces, nada de esto sale en un video.</p>
+  <div class="grid g2"><div class="card up">${lista(MARCA.limites)}<p class="mut sm" style="margin-top:14px">${esc(MARCA.reservado)}</p></div>
+    <div class="card dk up" style="--d:.06s"><span class="tile" style="background:var(--pj)">${ic("lock")}</span><h3 style="margin:14px 0 6px">Guiones completos. <i>En privado.</i></h3><p class="mut">Los guiones palabra por palabra no están en esta página. Los guarda la agencia.</p></div></div>
+  <h2 class="up" style="margin:56px 0 6px">Nos falta. <i>Para que suene a PHR.</i></h2><p class="sub">Con esto el contenido deja de ser genérico.</p>
+  <div class="grid g2" style="align-items:start"><div class="card up"><h3 style="margin-bottom:14px">Material.</h3>${FALTA.map((x) => `<div style="display:flex;gap:10px;margin-bottom:10px">${ic("circle-dashed")}<span>${esc(x)}</span></div>`).join("")}</div>
+    <div class="card up" style="--d:.06s"><h3 style="margin-bottom:14px">${PREGUNTAS.length} preguntas para el equipo.</h3>${PREGUNTAS.map((x) => `<div style="display:flex;gap:10px;margin-bottom:10px">${ic("circle-dashed")}<span>${esc(x)}</span></div>`).join("")}</div></div>
+  <div style="display:flex;gap:10px;margin-top:40px;flex-wrap:wrap"><a class="btn" href="#/calendario">Ver el calendario ${ic("arrow-right")}</a><a class="btn g" href="#/funnel/myriam">Ver el funnel con Myriam</a></div>`;
+
+V.servicios = () => `<h1 class="up">Servicios. <i>Con Myriam, por mes.</i></h1><p class="sub">Se ofrecen a quien ya probó la app. Tarifas de la propuesta de agosto 2026, por confirmar con Myriam.</p>
+  <div class="grid g3">${SERVICIOS.map((s, k) => `<div class="card hov up ${s.top ? "dk" : ""}" style="--d:${k * .06}s;display:flex;flex-direction:column;gap:12px"><span class="chip ${s.top ? "p" : ""}" style="align-self:flex-start">${s.top ? "Recomendado" : "Con Myriam"}</span><h2>${esc(s.n)}</h2><span class="pr">${s.p}</span><p class="mut">${esc(s.d)}</p><p class="sm" style="margin-top:auto"><b>Para.</b> ${esc(s.para)}</p></div>`).join("")}</div>
+  <div class="card up" style="margin-top:16px"><h3 style="margin-bottom:16px">Cómo se vende. <i>Sin negociar.</i></h3>${flujo([["Cotizador"], ["Evaluación de 90 minutos"], ["Plan elegido"], ["Primer pago"], ["Reevaluación a 3 meses"]])}</div>
+  <div class="grid g2" style="margin-top:16px"><div class="card up"><h3 style="margin-bottom:8px">Reglas de la tarifa.</h3><p class="mut">Una sola regla: se cobra por hora guiada. Frecuencia: 8 sesiones −5%, 12 sesiones −10%. Presencial +15%, híbrida +8%. Prepago trimestral −5%, semestral −10%. Cotización válida 7 días.</p></div>
+    <div class="card up" style="display:flex;justify-content:space-between;align-items:center;gap:14px"><div><h3>El cotizador ya existe.</h3><p class="mut">Calcula el primer pago y la mensualidad.</p></div><a class="btn" href="https://cotizacionphr.netlify.app" target="_blank">Abrirlo</a></div></div>
+  <p class="soft sm up" style="margin-top:14px">La evaluación funcional es una valoración de desempeño y línea base. No es diagnóstico clínico.</p>`;
+
+V.entregables = () => `<h1 class="up">Por crear. <i>Lo que falta.</i></h1><p class="sub">Piezas que los embudos necesitan y todavía no existen. Se hacen con tu OK.</p>
+  <div class="grid g2">${FUNNELS.flatMap((f) => f.regalos.map((r) => ({ f, r }))).map(({ f, r }, k) => `<div class="card up" style="--d:${k * .05}s"><span class="chip">${esc(corto(f))}</span><h3 style="margin:12px 0 6px">${esc(r.n)}</h3><p class="mut sm">${esc(r.d)}</p><p class="sm" style="margin-top:10px">Palabra <span class="kw">${esc(r.k)}</span></p></div>`).join("")}</div>`;
+
+function post() { lucide.createIcons(); ajusta(); }
+function ruta() { const h = location.hash || "#/", p = h.slice(2).split("/");
+  $("#nav").innerHTML = NAV.map(([href, l, i]) => `<a class="nl ${(href === "#/" ? h === "#/" : h.startsWith(href) || (href === "#/ofertas" && p[0] === "oferta") || (href === "#/funnels" && p[0] === "funnel")) ? "on" : ""}" href="${href}"><span class="tile">${ic(i)}</span>${l}</a>`).join("");
+  const act = NAV.find(([href]) => href === "#/" ? h === "#/" : h.startsWith(href) || (href === "#/ofertas" && p[0] === "oferta") || (href === "#/funnels" && p[0] === "funnel")); $("#donde").textContent = "Sala de estrategia" + (act ? " · " + act[1] : ""); menu(false);
+  app.innerHTML = p[0] === "ofertas" ? V.ofertas() : p[0] === "oferta" ? V.oferta(p[1]) : p[0] === "funnels" ? V.funnels() : p[0] === "funnel" ? V.funnel(p[1]) : p[0] === "trafico" ? V.trafico() : p[0] === "contenido" ? V.contenido() : p[0] === "calendario" ? V.calendario() : p[0] === "servicios" ? V.servicios() : p[0] === "entregables" ? V.entregables() : V.inicio();
+  post(); scrollTo(0, 0); }
+function menu(v) { const a = $("aside"); a.classList.toggle("ab", v); $("#hb").setAttribute("aria-expanded", v); }
+$("#hb").onclick = () => menu(!$("aside").classList.contains("ab")); $("#vel").onclick = () => menu(false); $(".menu").addEventListener("click", (e) => { if (e.target.closest("a")) menu(false); });
+addEventListener("hashchange", ruta); addEventListener("resize", ajusta); 
+document.addEventListener("click", (e) => { const t = e.target, q = (a) => t.closest(`[${a}]`); let b;
+  if ((b = q("data-camp"))) { const i = CAMPANAS.findIndex((c) => c.f === b.dataset.camp); st.camp = i < 0 ? null : i; st.adm = "conj"; return; }
+  if ((b = q("data-vista"))) { st.vista = b.dataset.vista; const f = F(location.hash.split("/")[2]); $("#vista").innerHTML = vistaHTML(f); $$("#segv button").forEach((x) => x.classList.toggle("on", x === b)); return post(); }
+  if ((b = q("data-adm"))) { st.adm = b.dataset.adm; $("#adm").innerHTML = admHTML(); return post(); }
+  if ((b = q("data-campi"))) { const i = +b.dataset.campi; st.camp = i < 0 ? null : i; if (b.dataset.ir) st.adm = b.dataset.ir; else if (i >= 0 && st.adm === "camp" && st._last === i) st.adm = "conj"; st._last = i; $("#adm").innerHTML = admHTML(); return post(); }
+  if ((b = q("data-cal"))) { st.cal = b.dataset.cal; $("#cal").innerHTML = calHTML(); $$("#segc button").forEach((x) => x.classList.toggle("on", x === b)); return; }
+  if ((b = q("data-dia"))) { st.dia = b.dataset.dia.split(",").map(Number); $("#cal").innerHTML = calHTML(); $("#hoja").innerHTML = hojaHTML(); return post(); }
+});
+ruta();
+</script>
+</body>
+</html>

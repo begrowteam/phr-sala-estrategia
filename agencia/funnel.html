@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Piensa y Hazte Rápido</title>
+<meta name="robots" content="noindex">
+<script src="https://unpkg.com/lucide@1.89.0/dist/umd/lucide.min.js"></script>
+<style>
+:root{--ink:#1d1d1f;--mute:#6e6e73;--soft:#86868b;--bg:#fff;--gris:#f5f5f7;--line:#d2d2d7;--pj:#FF5A3C}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;letter-spacing:-.011em;line-height:1.47;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;border:0;background:none;color:inherit;cursor:pointer}
+svg.lucide{width:1em;height:1em;stroke-width:2}
+.w{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.76);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)}
+nav .w{height:52px;display:flex;align-items:center;justify-content:space-between}
+nav b{font-size:15px;font-weight:600}nav span{color:var(--soft);font-weight:400}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--pj);color:#fff;border-radius:980px;padding:13px 24px;font-size:16px;font-weight:500;transition:transform .2s,filter .2s}
+.btn:hover{filter:brightness(1.08);transform:scale(1.02)}.btn.s{padding:7px 15px;font-size:13px}.btn.k{background:var(--ink)}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}.rv.on{opacity:1;transform:none}
+.hero{text-align:center;padding:64px 0 0}
+.eye{color:var(--pj);font-weight:600;font-size:17px}
+h1{font-size:clamp(38px,6.6vw,72px);line-height:1.04;font-weight:700;letter-spacing:-.035em;margin:10px auto 16px;max-width:880px}
+h1 i,h2 i{font-style:normal;color:var(--soft)}
+.lead{font-size:clamp(18px,2.1vw,22px);color:var(--mute);max-width:620px;margin:0 auto 26px;line-height:1.38}
+.precio{font-size:14px;color:var(--mute);margin-top:14px}
+.foto{margin:46px auto 0;max-width:980px;border-radius:28px;overflow:hidden;aspect-ratio:16/9;background:var(--gris)}
+.foto img{width:100%;height:112%;object-fit:cover;object-position:50% 22%;will-change:transform}
+section{padding:90px 0}
+h2{font-size:clamp(30px,4.4vw,48px);line-height:1.07;font-weight:700;letter-spacing:-.03em;margin-bottom:14px}
+.cen{text-align:center}.cen .lead{margin-bottom:0}
+.bento{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px}
+.bx{background:var(--gris);border-radius:24px;padding:30px;min-height:170px;display:flex;flex-direction:column;justify-content:space-between;gap:26px;transition:transform .4s}
+.bx:hover{transform:scale(1.015)}
+.bx .n{width:40px;height:40px;border-radius:11px;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:20px}
+.bx p{font-size:21px;font-weight:600;line-height:1.2;letter-spacing:-.02em}
+.osc{background:var(--ink);color:#f5f5f7}.osc .lead,.osc i{color:#a1a1a6}
+.wd{max-width:760px;margin:40px auto 0;background:#2a2a2c;border-radius:28px;padding:34px;text-align:center}
+.cd{display:flex;justify-content:center;gap:14px;margin-top:8px}.cd div{min-width:86px}.cd b{display:block;font-size:54px;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}.cd small{color:#a1a1a6;font-size:12px}
+.esc{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.esc div{border-radius:16px;padding:16px 10px;background:#1d1d1f;color:#a1a1a6}.esc div.on{background:var(--pj);color:#fff}.esc b{display:block;font-size:32px;font-weight:700;color:#f5f5f7;letter-spacing:-.02em}.esc div.on b{color:#fff}
+.bar{height:10px;border-radius:10px;background:#1d1d1f;overflow:hidden;margin:18px 0 8px}.bar i{display:block;height:100%;width:0;background:var(--pj);border-radius:10px;transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
+.sl{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px}.sl button{background:#1d1d1f;color:#f5f5f7;border-radius:12px;padding:12px 4px;font-size:14px;transition:background .2s}.sl button:hover,.sl button.on{background:var(--pj)}
+.reg{display:grid;gap:12px;margin-top:36px}
+.rg{display:flex;gap:18px;align-items:center;background:var(--gris);border-radius:22px;padding:20px}
+.rg .pdf{width:62px;height:82px;border-radius:8px;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:600;flex:none;box-shadow:0 12px 24px -12px rgba(0,0,0,.5)}
+.rg b{font-size:19px;letter-spacing:-.02em}.rg p{color:var(--mute);font-size:15px}
+.form{max-width:520px;margin:34px auto 0;display:grid;gap:10px}
+.inp{width:100%;font:inherit;font-size:17px;padding:16px 18px;border-radius:14px;border:1px solid var(--line);outline:0;background:#fff;transition:border-color .2s,box-shadow .2s}
+.inp:focus{border-color:var(--pj);box-shadow:0 0 0 4px color-mix(in srgb,var(--pj) 18%,transparent)}
+.err{color:#b3261e;font-size:14px;min-height:20px;text-align:center}
+.ok{display:none;text-align:center;padding:30px 0}.ok .c{width:70px;height:70px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:32px;margin:0 auto 16px;animation:pop .6s cubic-bezier(.2,1.5,.4,1)}
+@keyframes pop{from{transform:scale(0)}}
+footer{border-top:1px solid rgba(0,0,0,.08);padding:22px 0;font-size:12px;color:var(--soft);text-align:center}
+@media(max-width:700px){.bento{grid-template-columns:1fr}section{padding:64px 0}.hero{padding-top:44px}.cd b{font-size:40px}.cd div{min-width:64px}.foto{border-radius:20px;aspect-ratio:4/4}}
+.esc b{overflow-wrap:anywhere;font-size:clamp(20px,6vw,30px)}.esc div{min-width:0}
+.dol{display:grid;gap:12px;max-width:760px;margin:30px auto 0;text-align:left}.dol div{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;font-size:17px;line-height:1.35}.dol i{flex:none;color:var(--pj);font-size:22px;margin-top:1px}
+.stk{max-width:760px;margin:34px auto 0;background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden;text-align:left;box-shadow:0 18px 50px rgba(0,0,0,.07)}
+.stk .r{display:grid;grid-template-columns:34px 1fr auto;gap:14px;align-items:center;padding:16px 22px;border-bottom:1px solid var(--gris)}.stk .r b{display:block;font-size:17px}.stk .r small{color:var(--mute);font-size:14px;line-height:1.3}.stk .ck{width:30px;height:30px;border-radius:50%;background:color-mix(in srgb,var(--pj) 14%,#fff);color:var(--pj);display:grid;place-items:center;font-size:16px}.stk .v{font-weight:700;font-size:16px;white-space:nowrap;color:var(--ink)}.stk .v.inc{color:var(--pj);font-size:14px}
+.stk .tt{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:22px;background:linear-gradient(135deg,#FF5A3C,#FF3D6E);color:#fff}.stk .tt b{font-size:clamp(28px,6vw,40px);letter-spacing:-.03em}.stk .tt span{opacity:.92;font-size:15px}
+.pas{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:900px;margin:30px auto 0;text-align:left}.pas div{background:var(--gris);border-radius:22px;padding:22px}.pas em{font-style:normal;width:34px;height:34px;border-radius:50%;background:var(--pj);color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:12px}.pas b{display:block;font-size:18px;margin-bottom:4px}.pas small{color:var(--mute);font-size:15px}
+.faq{max-width:760px;margin:28px auto 0;text-align:left;display:grid;gap:10px}.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px}.faq summary{font-weight:600;font-size:17px;cursor:pointer}.faq p{color:var(--mute);margin-top:8px;font-size:16px}
+.wab{position:fixed;right:16px;bottom:16px;z-index:9;display:inline-flex;gap:8px;align-items:center;background:#25D366;color:#fff;border-radius:980px;padding:13px 20px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+@media(max-width:700px){.pas{grid-template-columns:1fr}.stk .r{grid-template-columns:30px 1fr;}.stk .r .v{grid-column:2;margin-top:-6px}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="datos.js"></script>
+<script>
+const id = new URLSearchParams(location.search).get("f") || "prueba", f = FUNNELS.find((x) => x.id === id) || FUNNELS[0], p = f.pagina;
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const ic = (n) => `<i data-lucide="${n}"></i>`;
+document.documentElement.style.setProperty("--pj", "#FF5A3C"); document.title = p.tit + " · Piensa y Hazte Rápido";
+// titular en dos tonos: la segunda mitad en gris
+const dos = (t) => { const i = t.indexOf(":") > 0 ? t.indexOf(":") + 1 : t.lastIndexOf(" ", Math.floor(t.length * .58)); return `${esc(t.slice(0, i))}<i>${esc(t.slice(i))}</i>`; };
+const ICO = ["chart-no-axes-column", "wallet", "handshake", "clapperboard", "users", "sparkles"];
+document.getElementById("app").innerHTML = `
+<nav><div class="w"><b>Piensa y Hazte Rápido <span>· ${esc(f.oferta.split(" · ")[0])}</span></b><a class="btn s" href="#registro">${esc(p.cta.split(" por ")[0])}</a></div></nav>
+<header class="hero"><div class="w"><p class="eye rv">${esc(f.etapa)} · ${esc(f.oferta)}</p><h1 class="rv" style="--d:.08s">${dos(p.tit)}</h1><p class="lead rv" style="--d:.16s">${esc(p.sub)}</p>
+  <a class="btn rv" style="--d:.24s" href="#registro">${esc(p.cta)} ${ic("arrow-right")}</a><p class="precio rv" style="--d:.3s">Sin compromiso. Te responde el equipo por WhatsApp.</p>
+  <div class="foto rv" style="--d:.2s"><img id="hf" src="../img/${f.img}.jpg" onerror="this.onerror=null;this.src='${IMG}${f.foto}.jpg'" alt=""></div></div></header>
+<section><div class="w cen"><p class="eye rv">${esc(p.dolor)}</p><h2 class="rv">¿Te suena familiar? <i>Pasa más de lo que crees.</i></h2>
+  <div class="dol">${p.dolores.map((x, i) => `<div class="rv" style="--d:${i * .08}s">${ic("circle-alert")}<span>${esc(x)}</span></div>`).join("")}</div></div></section>
+<section style="background:var(--gris)"><div class="w cen"><h2 class="rv">${esc(p.oferta_t)}. <i>Todo en uno.</i></h2>
+  <div class="stk rv">${p.stack.map(([n, d, v]) => `<div class="r"><span class="ck">${ic("check")}</span><div><b>${esc(n)}</b><small>${esc(d)}</small></div><span class="v ${v === "Incluido" || v === "Por confirmar" ? "inc" : ""}">${esc(v)}</span></div>`).join("")}
+    <div class="tt"><div><span>Tu inversión</span><br><b>${esc(p.total)}</b></div><span>${esc(p.totalNota)}</span></div></div>
+  <a class="btn rv" style="margin-top:26px" href="#registro">${esc(p.cta)} ${ic("arrow-right")}</a></div></section>
+<section><div class="w cen"><h2 class="rv">Así de simple. <i>Tres pasos.</i></h2>
+  <div class="pas">${p.pasos.map(([t, d], i) => `<div class="rv" style="--d:${i * .08}s"><em>${i + 1}</em><b>${esc(t)}</b><small>${esc(d)}</small></div>`).join("")}</div></div></section>
+<section style="background:var(--gris)"><div class="w"><div class="cen"><h2 class="rv">De regalo. <i>Para empezar ya.</i></h2><p class="lead rv">Piezas que se entregan por chat. Algunas aún se están creando.</p></div>
+  <div class="reg">${f.regalos.map((r, i) => `<div class="rg rv" style="--d:${i * .08}s"><span class="pdf">${r.f ? (r.f.endsWith(".zip") ? "ZIP" : "PDF") : "PRONTO"}</span><div><b>${esc(r.n)}</b><p>${esc(r.d)}</p></div></div>`).join("")}</div></div></section>
+<section><div class="w cen"><h2 class="rv">Preguntas. <i>Con respuesta clara.</i></h2><div class="faq">${p.faq.map(([q, a]) => `<details class="rv"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}</div></div></section>
+<section id="registro" style="background:var(--gris)"><div class="w cen"><h2 class="rv">${esc(p.cta.split(" por ")[0])}. <i>En un minuto.</i></h2><p class="lead rv">Escríbenos por WhatsApp y te cuentan los detalles.</p>
+  <div class="form rv" id="form"><input class="inp" id="n" placeholder="Tu nombre" maxlength="80" autocomplete="name">
+    <div class="err" id="err"></div><button class="btn" id="go">${esc(p.cta)} ${ic("arrow-right")}</button></div>
+  <div class="ok" id="ok"><div class="c">${ic("check")}</div><h2>Listo. <i>Sigue en WhatsApp.</i></h2><p class="lead">Se abrió el chat con el mensaje listo para enviar.</p></div></div></section>
+<footer><div class="w">© 2026 Piensa y Hazte Rápido · Entrenamiento mental, no diagnóstico clínico</div></footer>
+<a class="wab" href="https://wa.me/${WA}?text=${encodeURIComponent("Hola, quiero información de: " + f.oferta.split(" · ")[0])}" target="_blank" rel="noopener">${ic("message-circle")} WhatsApp</a>`;
+lucide.createIcons();
+const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("on"); e.target.querySelectorAll("[data-w]").forEach((b) => (b.style.width = b.dataset.w + "%")); io.unobserve(e.target); } }), { threshold: .12 });
+document.querySelectorAll(".rv").forEach((e) => io.observe(e));
+const hf = document.getElementById("hf"); addEventListener("scroll", () => { if (scrollY < 900) hf.style.transform = `translateY(${-scrollY * .07}px)`; }, { passive: true });
+// contador real: próximo jueves 19:00
+const cd = document.getElementById("cd"); if (cd) { const t = new Date(); t.setDate(t.getDate() + ((4 - t.getDay() + 7) % 7 || 7)); t.setHours(19, 0, 0, 0);
+  const tick = () => { let s = Math.max(0, (t - Date.now()) / 1000 | 0); const d = s / 86400 | 0, h = s % 86400 / 3600 | 0, m = s % 3600 / 60 | 0; cd.innerHTML = [[d, "días"], [h, "horas"], [m, "min"], [s % 60, "seg"]].map(([v, l]) => `<div><b>${String(v).padStart(2, "0")}</b><small>${l}</small></div>`).join(""); }; tick(); setInterval(tick, 1000); }
+document.querySelectorAll(".sl button").forEach((b) => b.onclick = () => { document.querySelectorAll(".sl button").forEach((x) => x.classList.remove("on")); b.classList.add("on"); });
+document.getElementById("go").onclick = () => { const err = document.getElementById("err"), name = document.getElementById("n").value.trim(); err.textContent = "";
+  if (name.length < 2) return (err.textContent = "Escribe tu nombre.");
+  const msg = "Hola, soy " + name + ". Quiero información de: " + f.oferta.split(" · ")[0] + ".";
+  window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
+  document.getElementById("form").style.display = "none"; document.getElementById("ok").style.display = "block"; lucide.createIcons(); };
+</script>
+</body>
+</html>
