@@ -351,8 +351,8 @@ V.oferta = (id) => { const o = O(id); if (!o) return V.ofertas(); const f = F(id
       <div class="card up" style="--d:.18s"><div class="row" style="padding:0"><span><span class="cap">Siguiente escalón</span><br><b style="font-size:17px">${esc(o.sube)}</b></span>${f ? `<a class="btn" href="#/funnel/${f.id}">Ver su funnel ${ic("arrow-right")}</a>` : ""}</div></div></div></div>`; };
 
 V.funnels = () => `<h1 class="up">Funnels. <i>Un embudo por oferta.</i></h1><p class="sub">Cada uno tiene su página real, sus videos, sus regalos y el chat que cierra la venta.</p>
-  <div class="grid g2">${FUNNELS.map((f, k) => `<a class="card of hov up" style="--d:${k * .06}s" href="#/funnel/${f.id}"><div class="ft"><img src="${IMG}${f.foto}.jpg" alt=""></div><div class="bd"><span class="kn">${esc(f.oferta)}</span><h2>${esc(f.nombre)}</h2><p class="mut">${esc(f.meta)}</p>
-    <div style="display:flex;gap:8px;margin-top:auto;padding-top:16px;flex-wrap:wrap"><span class="chip">${f.videos.length} videos</span><span class="chip">${f.regalos.length} regalos</span><span class="chip">${CAMPANAS.filter((c) => c.f === f.id).length} campañas</span></div></div></a>`).join("")}</div>`;
+  <div class="grid g2">${FUNNELS.map((f, k) => `<a class="card of hov up" style="--d:${k * .06}s" href="#/funnel/${f.id}"><div class="ft"><img src="../img/${f.img}.jpg" alt="" onerror="this.onerror=null;this.src='${IMG}${f.foto}.jpg'"></div><div class="bd"><span class="kn">${esc(f.oferta)}</span><h2>${esc(f.nombre)}</h2><p class="mut">${esc(f.meta)}</p>
+    <div style="display:flex;gap:8px;margin-top:auto;padding-top:16px;flex-wrap:wrap"><span class="chip">${f.videos.length} videos</span><span class="chip">${f.regalos.length} ${f.regalos.length===1?"regalo":"regalos"}</span><span class="chip">${CAMPANAS.filter((c) => c.f === f.id).length} ${CAMPANAS.filter((c) => c.f === f.id).length===1?"campaña":"campañas"}</span></div></div></a>`).join("")}</div>`;
 
 const vistaHTML = (f) => st.vista === "pc" ? `<div class="esc-d"><div class="mac"><div class="bar"><b></b><b></b><b></b><span class="url">piensayhazterapido.com/${f.id}</span></div><div class="frw" id="frw"><iframe class="fr" id="fr" src="funnel.html?f=${f.id}" loading="lazy" title="Página"></iframe></div></div></div>`
   : `<div class="iph"><div class="sc"><iframe src="funnel.html?f=${f.id}" title="Página en celular"></iframe></div></div>`;
@@ -469,7 +469,7 @@ function ruta() { const h = location.hash || "#/", p = h.slice(2).split("/");
   post(); scrollTo(0, 0); }
 function menu(v) { const a = $("aside"); a.classList.toggle("ab", v); $("#hb").setAttribute("aria-expanded", v); }
 $("#hb").onclick = () => menu(!$("aside").classList.contains("ab")); $("#vel").onclick = () => menu(false); $(".menu").addEventListener("click", (e) => { if (e.target.closest("a")) menu(false); });
-addEventListener("hashchange", ruta); addEventListener("resize", ajusta); 
+addEventListener("load", () => lucide.createIcons()); addEventListener("hashchange", ruta); addEventListener("resize", ajusta); 
 document.addEventListener("click", (e) => { const t = e.target, q = (a) => t.closest(`[${a}]`); let b;
   if ((b = q("data-camp"))) { const i = CAMPANAS.findIndex((c) => c.f === b.dataset.camp); st.camp = i < 0 ? null : i; st.adm = "conj"; return; }
   if ((b = q("data-vista"))) { st.vista = b.dataset.vista; const f = F(location.hash.split("/")[2]); $("#vista").innerHTML = vistaHTML(f); $$("#segv button").forEach((x) => x.classList.toggle("on", x === b)); return post(); }
