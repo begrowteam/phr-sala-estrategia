@@ -369,7 +369,7 @@ V.funnel = (id) => { const f = F(id); if (!f) return V.funnels(); const p = f.pa
         <div class="an"><span class="tile">${ic("type")}</span><div><b>Titular</b><p class="mut sm">${esc(p.tit)}</p></div></div>
         <div class="an"><span class="tile">${ic("mouse-pointer-click")}</span><div><b>Botón</b><p class="mut sm">${esc(p.cta)}</p></div></div>
         <div class="an"><span class="tile">${ic("image")}</span><div><b>Fotografía</b><p class="mut sm">Imagen de la marca. Se reemplaza por fotos reales.</p></div></div>
-        ${p.widgets.map((w) => `<div class="an"><span class="tile" style="background:var(--pj)">${ic("sparkles")}</span><div><b>Widget</b><p class="mut sm">${esc(w)}</p></div></div>`).join("")}
+        ${[`Oferta apilada con su valor total: ${p.total}`,`${p.dolores.length} dolores y ${p.pasos.length} pasos`,`${p.faq.length} preguntas frecuentes`,"Botón flotante de WhatsApp"].map((w) => `<div class="an"><span class="tile" style="background:var(--pj)">${ic("sparkles")}</span><div><b>Widget</b><p class="mut sm">${esc(w)}</p></div></div>`).join("")}
         </div></div></div></section>
 
   <section class="blk"><header><div><span class="kn">Paso 2</span><h2>Los videos. <i>Cada uno con su intención.</i></h2></div><div style="display:flex;gap:14px;flex-wrap:wrap" class="sm mut"><span class="ln" style="--c:#1d1d1f">Nicho</span><span class="ln" style="--c:var(--pj)">Avatar</span><span class="ln" style="--c:#86868b">Público</span></div></header>
